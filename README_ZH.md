@@ -30,7 +30,7 @@
 ### 定理 I　Hooke 原子在所有正频率下的严格正性
 
 $$
-\boxed{T_{\rm exact}(\omega)>T_{\rm RHF}(\omega)\qquad\forall\,\omega>0}
+\boxed{T_{\rm exact}(\omega)>T_{\rm RHF}(\omega)\qquad\forall \omega>0}
 $$
 
 对三维谐振势 $v(r)=\omega^2r^2/2$ 和裸库仑排斥，上式对全局闭壳层极小态成立。[解析证明](HOOKE.md)在整个耦合范围内证明精确动能的下界高于 RHF 动能的上界。[FLINT](scripts/hooke_certificate.py) 和 [Python Fraction](scripts/hooke_independent.py) 独立复核多项式不等式。[Lean](lean/HFKinetic/Hooke.lean) 验证由解析估计推出严格正号的代数步骤。
@@ -43,15 +43,15 @@ $$
 
 考虑三维非相对论两电子体系，核为正整数电荷点核，电子间为裸库仑排斥，并要求全局 HF 极小态保持对称性。单核时，维里定理给出 $T_{\rm exact}-T_{\rm HF}=E_{\rm HF}-E_{\rm exact}\ge0$，排除了反转。
 
-[两核证明](COUNTEREXAMPLE.md)取电荷 $(M+1,M)$，核间距为 $(\log M)/M$ 量级。对每个充分大的整数 $M$，HF 占据空间唯一且为闭壳层，并有 $T_{\rm HF}-T_{\rm exact}>0.013\,M\log M$（原子单位）。连续证明用到[单电子劈裂估计](SPLITTING.md)。Lean 验证了[有限维和标量步骤](lean/HFKinetic/Transfer.lean)。
+[两核证明](COUNTEREXAMPLE.md)取电荷 $(M+1,M)$，核间距为 $(\log M)/M$ 量级。对每个充分大的整数 $M$，HF 占据空间唯一且为闭壳层，并有 $T_{\rm HF}-T_{\rm exact}>0.013 M\log M$（原子单位）。连续证明用到[单电子劈裂估计](SPLITTING.md)。Lean 验证了[有限维和标量步骤](lean/HFKinetic/Transfer.lean)。
 
 ### 定理 III　大电荷极限下不消失的相对反转
 
 $$
-\boxed{T_{\rm exact}<0.90\,T_{\rm HF}}
+\boxed{T_{\rm exact}<0.90 T_{\rm HF}}
 $$
 
-[解析构造](RELATIVE.md)先固定一个有限核数及整数电荷比。对**每个充分大的整数放大倍数**，均可选择有理核坐标，使反转超过 10%。只用三个核就能达到 $T_{\rm exact}<0.97\,T_{\rm HF}$。两族的 HF 占据空间均唯一且为闭壳层，核几何允许随放大倍数调整。
+[解析构造](RELATIVE.md)先固定一个有限核数及整数电荷比。对**每个充分大的整数放大倍数**，均可选择有理核坐标，使反转超过 10%。只用三个核就能达到 $T_{\rm exact}<0.97 T_{\rm HF}$。两族的 HF 占据空间均唯一且为闭壳层，核几何允许随放大倍数调整。
 
 ### 定理 IV　经 Lean 验证的一般电荷比三核反例
 

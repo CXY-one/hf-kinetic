@@ -30,7 +30,7 @@ All percentages use $T_{\rm HF}$ as the denominator. The linked research notes a
 ### Theorem I — Hooke’s atom at all positive frequencies
 
 $$
-\boxed{T_{\rm exact}(\omega)>T_{\rm RHF}(\omega)\qquad\forall\,\omega>0}
+\boxed{T_{\rm exact}(\omega)>T_{\rm RHF}(\omega)\qquad\forall \omega>0}
 $$
 
 For the three-dimensional harmonic trap $v(r)=\omega^2r^2/2$ with bare Coulomb repulsion, the inequality holds for the global closed-shell minimum. The [analytical proof](HOOKE.md) bounds the exact kinetic energy from below and the RHF value from above. The bounds stay strictly apart across the entire coupling range. Independent [FLINT](scripts/hooke_certificate.py) and [Python Fraction](scripts/hooke_independent.py) calculations certify polynomial inequalities. [Lean](lean/HFKinetic/Hooke.lean) verifies the algebraic comparison given the analytical bounds.
@@ -43,15 +43,15 @@ $$
 
 Consider two nonrelativistic electrons in three dimensions, positive integer point nuclei, bare Coulomb repulsion and a symmetry-preserving global HF minimum. For one nucleus the virial theorem gives $T_{\rm exact}-T_{\rm HF}=E_{\rm HF}-E_{\rm exact}\ge0$.
 
-The [two-centre proof](COUNTEREXAMPLE.md) takes charges $(M+1,M)$ and a separation of order $(\log M)/M$. For every sufficiently large integer $M$, the unique HF occupied space is closed-shell and $T_{\rm HF}-T_{\rm exact}>0.013\,M\log M$ in atomic units. The continuum argument uses [one-electron splitting estimates](SPLITTING.md). Lean checks [finite-dimensional and scalar steps](lean/HFKinetic/Transfer.lean).
+The [two-centre proof](COUNTEREXAMPLE.md) takes charges $(M+1,M)$ and a separation of order $(\log M)/M$. For every sufficiently large integer $M$, the unique HF occupied space is closed-shell and $T_{\rm HF}-T_{\rm exact}>0.013 M\log M$ in atomic units. The continuum argument uses [one-electron splitting estimates](SPLITTING.md). Lean checks [finite-dimensional and scalar steps](lean/HFKinetic/Transfer.lean).
 
 ### Theorem III — Non-vanishing relative reversals
 
 $$
-\boxed{T_{\rm exact}<0.90\,T_{\rm HF}}
+\boxed{T_{\rm exact}<0.90 T_{\rm HF}}
 $$
 
-The [analytical construction](RELATIVE.md) fixes a finite number of nuclei and an integer charge ratio. For **every sufficiently large integer multiplier**, one can choose rational nuclear positions giving a reversal above 10%. A three-nucleus construction already gives $T_{\rm exact}<0.97\,T_{\rm HF}$. Both families retain a unique closed-shell HF occupied space. Their geometries may vary with the multiplier.
+The [analytical construction](RELATIVE.md) fixes a finite number of nuclei and an integer charge ratio. For **every sufficiently large integer multiplier**, one can choose rational nuclear positions giving a reversal above 10%. A three-nucleus construction already gives $T_{\rm exact}<0.97 T_{\rm HF}$. Both families retain a unique closed-shell HF occupied space. Their geometries may vary with the multiplier.
 
 ### Theorem IV — Machine-verified three-centre counterexamples
 
