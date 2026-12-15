@@ -1,0 +1,3668 @@
+{
+  "status": "numerical only; electronic energies omit nuclear repulsion; distances in bohr",
+  "pyscf": "2.15.1",
+  "numpy": "2.2.6",
+  "units": "E and T in physical hartree. shift-subtracted E residuals and complement eigenvalues in Hartree/scale.",
+  "rows": [
+    {
+      "label": "H2 R=1.4",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            1.4,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvdz",
+      "n": 10,
+      "singlet_dimension": 55,
+      "S_min": 0.043746977591863904,
+      "E_singlet": -1.8776844462828564,
+      "E_RHF": -1.8429951632656048,
+      "E_UHF_best": -1.8429951632656048,
+      "T_singlet": 1.13716109081733,
+      "T_RHF": 1.0964164715268936,
+      "T_UHF_best": 1.0964164715268936,
+      "Tc_RHF": 0.04074461929043638,
+      "Tc_UHF_best": 0.04074461929043638,
+      "spin_overlap": 1.0,
+      "energy_gap_scaled": 0.034689283017251604,
+      "RHF_residual": 4.880313451596942e-16,
+      "RHF_dual_gap_fp": 2.220446049250313e-16,
+      "UHF_selected_gradient": 1.5206063223160912e-15,
+      "triplet_lower_minus_singlet": -0.0091019183301434,
+      "triplet_minus_singlet": 0.39240672925892417,
+      "triplet_residual": 1.8917183377802447e-10,
+      "singlet_residual": 1.8314322241093993e-11,
+      "FCI_matvecs": 12,
+      "spin_Hessian_quadratic_min": 0.26882268948902976,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 0,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.6818011760798117,
+          "residual": 1.8314322241093993e-11,
+          "matvecs": 12,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.6726992577496683,
+          "ritz": 1.074207905338736,
+          "residual": 1.8917183377802447e-10,
+          "matvecs": 8,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.22567967711045445,
+          "ritz": 0.25789288051194864,
+          "residual": 1.2789798442182315e-09,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.8983789348601228,
+          "ritz": 0.41482898566440846,
+          "residual": 2.1029002447839528e-08,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.6726992577496683,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": 0.25789288051194864,
+        "residual": 2.1029002447839528e-08,
+        "singlet": 0.41482898566440846,
+        "triplet": 0.25789288051194864
+      },
+      "UHF_starts": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.5206063223160912e-15
+        ],
+        [
+          -1.1102230246251565e-16,
+          0.0,
+          1.0,
+          3.7150497050231866e-11
+        ],
+        [
+          1.1102230246251565e-16,
+          -2.220446049250313e-16,
+          1.0000000000000002,
+          1.4575375974432596e-11
+        ],
+        [
+          -1.1102230246251565e-16,
+          -2.220446049250313e-16,
+          1.0,
+          5.4195504067714356e-11
+        ],
+        [
+          0.0,
+          4.440892098500626e-16,
+          1.0000000000000002,
+          4.8281588472206896e-11
+        ]
+      ],
+      "symmetric_half_splitting": 0.3363496288748342,
+      "symmetric_kinetic_half_difference": 0.015204444102235481
+    },
+    {
+      "label": "H2 R=1.4",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            1.4,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvtz",
+      "n": 28,
+      "singlet_dimension": 406,
+      "S_min": 0.0015995344819107018,
+      "E_singlet": -1.8866203078300257,
+      "E_RHF": -1.8472462397686118,
+      "E_UHF_best": -1.8472462397686118,
+      "T_singlet": 1.171410496100842,
+      "T_RHF": 1.1231240532091247,
+      "T_UHF_best": 1.1231240532091247,
+      "Tc_RHF": 0.04828644289171662,
+      "Tc_UHF_best": 0.04828644289171662,
+      "spin_overlap": 1.0,
+      "energy_gap_scaled": 0.03937406806141386,
+      "RHF_residual": 3.588164205555233e-15,
+      "RHF_dual_gap_fp": 2.220446049250313e-16,
+      "UHF_selected_gradient": 5.314185590801471e-15,
+      "triplet_lower_minus_singlet": -0.00864201577155066,
+      "triplet_minus_singlet": 0.3929793190751085,
+      "triplet_residual": 1.2229923608825017e-10,
+      "singlet_residual": 1.2613052179575565e-10,
+      "FCI_matvecs": 13,
+      "spin_Hessian_quadratic_min": 0.2675256600048082,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 0,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.6807040854857904,
+          "residual": 1.2613052179575565e-10,
+          "matvecs": 13,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.6720620697142398,
+          "ritz": 1.073683404560899,
+          "residual": 1.2229923608825017e-10,
+          "matvecs": 10,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.24061361522740776,
+          "ritz": 0.25472868519679237,
+          "residual": 6.362245079111591e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.9126756849416475,
+          "ritz": 0.4031263971322849,
+          "residual": 6.517820884263133e-09,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.6720620697142398,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": 0.25472868519679237,
+        "residual": 6.517820884263133e-09,
+        "singlet": 0.4031263971322849,
+        "triplet": 0.25472868519679237
+      },
+      "UHF_starts": [
+        [
+          -1.1102230246251565e-16,
+          0.0,
+          1.0,
+          5.314185590801471e-15
+        ],
+        [
+          -2.220446049250313e-16,
+          6.661338147750939e-16,
+          1.0,
+          4.497853728878405e-11
+        ],
+        [
+          -2.220446049250313e-16,
+          6.661338147750939e-16,
+          1.0,
+          1.7971234593967112e-11
+        ],
+        [
+          -2.220446049250313e-16,
+          1.1102230246251565e-15,
+          1.0,
+          1.5799264367457236e-11
+        ],
+        [
+          -1.1102230246251565e-16,
+          6.661338147750939e-16,
+          1.0,
+          3.76995266692869e-11
+        ]
+      ],
+      "symmetric_half_splitting": 0.33603103485711977,
+      "symmetric_kinetic_half_difference": -0.001422770794231143
+    },
+    {
+      "label": "H2 R=1.4",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            1.4,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvqz",
+      "n": 60,
+      "singlet_dimension": 1830,
+      "S_min": 0.00032224384029008735,
+      "E_singlet": -1.8880815065353067,
+      "E_RHF": -1.8477447478801234,
+      "E_UHF_best": -1.8477447478801234,
+      "T_singlet": 1.1741069374633408,
+      "T_RHF": 1.1256001804888724,
+      "T_UHF_best": 1.1256001804888724,
+      "Tc_RHF": 0.04850675697446743,
+      "Tc_UHF_best": 0.04850675697446743,
+      "spin_overlap": 1.0,
+      "energy_gap_scaled": 0.04033675865518327,
+      "RHF_residual": 3.679075226430728e-15,
+      "RHF_dual_gap_fp": 2.220446049250313e-16,
+      "UHF_selected_gradient": 2.140923320195189e-14,
+      "triplet_lower_minus_singlet": -0.007990817074205792,
+      "triplet_minus_singlet": 0.3921133849293028,
+      "triplet_residual": 5.434358348962724e-11,
+      "singlet_residual": 3.306968485951593e-11,
+      "FCI_matvecs": 15,
+      "spin_Hessian_quadratic_min": 0.26779623823764653,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 0,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.6801504603341382,
+          "residual": 3.306968485951593e-11,
+          "matvecs": 15,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.6721596432599324,
+          "ritz": 1.072263845263441,
+          "residual": 5.434358348962724e-11,
+          "matvecs": 11,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.24102245872210615,
+          "ritz": 0.2544267514947403,
+          "residual": 2.68356538713805e-08,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.9131821019820385,
+          "ritz": 0.39846352613291547,
+          "residual": 1.7720377369176554e-08,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.6721596432599324,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": 0.2544267514947403,
+        "residual": 2.68356538713805e-08,
+        "singlet": 0.39846352613291547,
+        "triplet": 0.2544267514947403
+      },
+      "UHF_starts": [
+        [
+          2.220446049250313e-16,
+          0.0,
+          1.0000000000000002,
+          2.140923320195189e-14
+        ],
+        [
+          4.440892098500626e-16,
+          1.7763568394002505e-15,
+          0.9999999999999999,
+          4.2967151153501746e-11
+        ],
+        [
+          0.0,
+          1.9984014443252818e-15,
+          1.0000000000000002,
+          1.7220779439548433e-11
+        ],
+        [
+          4.440892098500626e-16,
+          1.9984014443252818e-15,
+          1.0000000000000002,
+          1.5146304011630046e-11
+        ],
+        [
+          1.1102230246251565e-16,
+          2.4424906541753444e-15,
+          1.0000000000000002,
+          3.53353807264194e-11
+        ]
+      ],
+      "symmetric_half_splitting": 0.33607982162996575,
+      "symmetric_kinetic_half_difference": -0.0013099658951786775
+    },
+    {
+      "label": "H2 R=1.4",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            1.4,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "aug-cc-pvqz",
+      "n": 92,
+      "singlet_dimension": 4278,
+      "S_min": 3.2864459534521264e-05,
+      "E_singlet": -1.8881522945630909,
+      "E_RHF": -1.8477587355280054,
+      "E_UHF_best": -1.8477587355280054,
+      "T_singlet": 1.1738325422649205,
+      "T_RHF": 1.1256097802930574,
+      "T_UHF_best": 1.1256097802930574,
+      "Tc_RHF": 0.04822276197186348,
+      "Tc_UHF_best": 0.04822276197186348,
+      "spin_overlap": 1.0,
+      "energy_gap_scaled": 0.04039355903508557,
+      "RHF_residual": 2.717393104643584e-14,
+      "RHF_dual_gap_fp": 6.661338147750939e-16,
+      "UHF_selected_gradient": 8.112184418653594e-14,
+      "triplet_lower_minus_singlet": -0.007968754126883804,
+      "triplet_minus_singlet": 0.3898676502587626,
+      "triplet_residual": 1.0223041101729002e-10,
+      "singlet_residual": 1.0923170118318319e-10,
+      "FCI_matvecs": 15,
+      "spin_Hessian_quadratic_min": 0.2677835150778834,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 0,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.6801103744215855,
+          "residual": 1.0923170118318319e-10,
+          "matvecs": 15,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.6721416202947017,
+          "ritz": 1.069978024680348,
+          "residual": 1.0223041101729002e-10,
+          "matvecs": 13,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.2410609907996275,
+          "ritz": 0.25421642687352847,
+          "residual": 1.4775063691701175e-08,
+          "matvecs": 11,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.9132026110943292,
+          "ritz": 0.3913882453243601,
+          "residual": 1.4069122152507979e-08,
+          "matvecs": 13,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.6721416202947017,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": 0.25421642687352847,
+        "residual": 1.4775063691701175e-08,
+        "singlet": 0.3913882453243601,
+        "triplet": 0.25421642687352847
+      },
+      "UHF_starts": [
+        [
+          -1.1102230246251565e-16,
+          0.0,
+          1.0,
+          8.112184418653594e-14
+        ],
+        [
+          -1.1102230246251565e-16,
+          3.774758283725532e-15,
+          1.0000000000000002,
+          3.84226488243942e-11
+        ],
+        [
+          1.1102230246251565e-16,
+          3.3306690738754696e-15,
+          1.0000000000000002,
+          1.5500891045681462e-11
+        ],
+        [
+          0.0,
+          2.886579864025407e-15,
+          1.0,
+          5.663947300374134e-11
+        ],
+        [
+          0.0,
+          3.774758283725532e-15,
+          1.0,
+          3.6959087254369765e-11
+        ]
+      ],
+      "symmetric_half_splitting": 0.3360708101473532,
+      "symmetric_kinetic_half_difference": -0.0013189478655191156
+    },
+    {
+      "label": "H2 R=3",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            3.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvdz",
+      "n": 10,
+      "singlet_dimension": 55,
+      "S_min": 0.18306234339492844,
+      "E_singlet": -1.384209044336757,
+      "E_RHF": -1.3196331764879732,
+      "E_UHF_best": -1.348876305591447,
+      "T_singlet": 0.8798826260893207,
+      "T_RHF": 0.7133420951227464,
+      "T_UHF_best": 0.924657484862337,
+      "Tc_RHF": 0.16654053096657404,
+      "Tc_UHF_best": -0.044774858773016596,
+      "spin_overlap": 0.5672513343926585,
+      "energy_gap_scaled": 0.06457586784878383,
+      "RHF_residual": 1.1818465435854693e-14,
+      "RHF_dual_gap_fp": -2.220446049250313e-16,
+      "UHF_selected_gradient": 1.59676718287218e-11,
+      "triplet_lower_minus_singlet": -0.22090150653676988,
+      "triplet_minus_singlet": 0.08158097682706944,
+      "triplet_residual": 1.1663140308248395e-12,
+      "singlet_residual": 3.68747358310696e-11,
+      "FCI_matvecs": 12,
+      "spin_Hessian_quadratic_min": -0.13359851834488698,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.4262686242371916,
+          "residual": 3.68747358310696e-11,
+          "matvecs": 12,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.2053671177004217,
+          "ritz": 0.507849601064261,
+          "residual": 1.1663140308248395e-12,
+          "matvecs": 9,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.4670626277013743,
+          "ritz": -0.14122768900796318,
+          "residual": 2.5242988521946993e-09,
+          "matvecs": 8,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.672429745401796,
+          "ritz": 0.13959275452161524,
+          "residual": 6.281032631401815e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.2053671177004217,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.14122768900796318,
+        "residual": 6.281032631401815e-09,
+        "singlet": 0.13959275452161524,
+        "triplet": -0.14122768900796318
+      },
+      "UHF_starts": [
+        [
+          -4.440892098500626e-16,
+          0.0,
+          1.0000000000000004,
+          3.388423909392452e-14
+        ],
+        [
+          -0.02924312910347393,
+          0.21131538973959063,
+          0.5672513343926585,
+          1.59676718287218e-11
+        ],
+        [
+          -0.02924312910347393,
+          0.21131538976980913,
+          0.5672513343430262,
+          1.4417703070452268e-11
+        ],
+        [
+          -0.02924312910347393,
+          0.21131538974748976,
+          0.5672513343796856,
+          8.025120629258063e-12
+        ],
+        [
+          -0.02924312910347393,
+          0.21131538974474595,
+          0.5672513343841914,
+          1.078354853627657e-11
+        ]
+      ],
+      "symmetric_half_splitting": 0.10268355885021074,
+      "symmetric_kinetic_half_difference": 0.1224223468993329
+    },
+    {
+      "label": "H2 R=3",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            3.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvtz",
+      "n": 28,
+      "singlet_dimension": 406,
+      "S_min": 0.07240405107630785,
+      "E_singlet": -1.388596299062072,
+      "E_RHF": -1.3219247510198084,
+      "E_UHF_best": -1.3501440641068423,
+      "T_singlet": 0.8744009748213524,
+      "T_RHF": 0.7136712241987179,
+      "T_UHF_best": 0.9245770289129758,
+      "Tc_RHF": 0.16072975062263484,
+      "Tc_UHF_best": -0.05017605409162307,
+      "spin_overlap": 0.5705728757089238,
+      "energy_gap_scaled": 0.06667154804226344,
+      "RHF_residual": 1.3760210287317e-16,
+      "RHF_dual_gap_fp": 4.440892098500626e-16,
+      "UHF_selected_gradient": 3.741107019076404e-12,
+      "triplet_lower_minus_singlet": -0.22259880672447213,
+      "triplet_minus_singlet": 0.08403933326427099,
+      "triplet_residual": 7.484346887376985e-11,
+      "singlet_residual": 7.646459896464501e-11,
+      "FCI_matvecs": 14,
+      "spin_Hessian_quadratic_min": -0.12958836381192773,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.4316028539921846,
+          "residual": 7.646459896464501e-11,
+          "matvecs": 14,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.2090040472677125,
+          "ritz": 0.5156421872564556,
+          "residual": 7.484346887376985e-11,
+          "matvecs": 10,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.4730494053815605,
+          "ritz": -0.1383761473474922,
+          "residual": 2.181196017009842e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.682053452649273,
+          "ritz": 0.1282384802888802,
+          "residual": 1.6306014729287607e-08,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.2090040472677125,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.1383761473474922,
+        "residual": 1.6306014729287607e-08,
+        "singlet": 0.1282384802888802,
+        "triplet": -0.1383761473474922
+      },
+      "UHF_starts": [
+        [
+          -1.6653345369377348e-16,
+          0.0,
+          1.0,
+          5.391344451006786e-16
+        ],
+        [
+          -0.028219313087033737,
+          0.2109058047142579,
+          0.5705728757089238,
+          3.741107019076404e-12
+        ],
+        [
+          -0.028219313087033793,
+          0.21090580473762632,
+          0.5705728756701504,
+          1.9661197235636e-11
+        ],
+        [
+          -0.028219313087033848,
+          0.21090580469901932,
+          0.5705728757342091,
+          1.9004702834162384e-11
+        ],
+        [
+          -0.02821931308703368,
+          0.21090580470901477,
+          0.570572875717623,
+          8.993038723062832e-12
+        ]
+      ],
+      "symmetric_half_splitting": 0.10450202363385552,
+      "symmetric_kinetic_half_difference": 0.123516542009214
+    },
+    {
+      "label": "H2 R=3",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            3.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvqz",
+      "n": 60,
+      "singlet_dimension": 1830,
+      "S_min": 0.014939431111420707,
+      "E_singlet": -1.3899086934972236,
+      "E_RHF": -1.3224438527918594,
+      "E_UHF_best": -1.3504391969179164,
+      "T_singlet": 0.8726330640634569,
+      "T_RHF": 0.7136335129019623,
+      "T_UHF_best": 0.9250137160534295,
+      "Tc_RHF": 0.15899955116149417,
+      "Tc_UHF_best": -0.05238065198997305,
+      "spin_overlap": 0.5712092414211886,
+      "energy_gap_scaled": 0.06746484070536413,
+      "RHF_residual": 1.0532772141336662e-15,
+      "RHF_dual_gap_fp": 2.220446049250313e-16,
+      "UHF_selected_gradient": 4.282856137196212e-12,
+      "triplet_lower_minus_singlet": -0.22213367120371336,
+      "triplet_minus_singlet": 0.08482702979747209,
+      "triplet_residual": 4.497343519111633e-11,
+      "singlet_residual": 3.196666486885182e-11,
+      "FCI_matvecs": 15,
+      "spin_Hessian_quadratic_min": -0.1286720101974861,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.43153390127717045,
+          "residual": 3.196666486885182e-11,
+          "matvecs": 15,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.2094002300734571,
+          "ritz": 0.5163609310746425,
+          "residual": 4.497343519111633e-11,
+          "matvecs": 11,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.47300794199061647,
+          "ritz": -0.13778800816226183,
+          "residual": 7.121947522063134e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.6824081720640736,
+          "ritz": 0.1254016837829584,
+          "residual": 8.713085135811515e-09,
+          "matvecs": 13,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.2094002300734571,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.13778800816226183,
+        "residual": 8.713085135811515e-09,
+        "singlet": 0.1254016837829584,
+        "triplet": -0.13778800816226183
+      },
+      "UHF_starts": [
+        [
+          1.6653345369377348e-16,
+          0.0,
+          1.0000000000000002,
+          1.9229898731403355e-15
+        ],
+        [
+          -0.027995344126056976,
+          0.21138020315146722,
+          0.5712092414211886,
+          4.282856137196212e-12
+        ],
+        [
+          -0.02799534412605703,
+          0.21138020315848405,
+          0.5712092414095457,
+          2.708526645324344e-12
+        ],
+        [
+          -0.027995344126056976,
+          0.21138020315265538,
+          0.5712092414192168,
+          3.096329525231226e-12
+        ],
+        [
+          -0.027995344126057087,
+          0.2113802031459474,
+          0.5712092414303503,
+          9.78104883799155e-12
+        ]
+      ],
+      "symmetric_half_splitting": 0.10470011503672627,
+      "symmetric_kinetic_half_difference": 0.12416905794495989
+    },
+    {
+      "label": "H2 R=3",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            3.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "aug-cc-pvqz",
+      "n": 92,
+      "singlet_dimension": 4278,
+      "S_min": 0.0006686146967629196,
+      "E_singlet": -1.3903398369113273,
+      "E_RHF": -1.3226105975561264,
+      "E_UHF_best": -1.350454135295158,
+      "T_singlet": 0.870450696737973,
+      "T_RHF": 0.7124746819216441,
+      "T_UHF_best": 0.9246568002833871,
+      "Tc_RHF": 0.15797601481632884,
+      "Tc_UHF_best": -0.05420610354541422,
+      "spin_overlap": 0.5716068256097483,
+      "energy_gap_scaled": 0.06772923935520081,
+      "RHF_residual": 1.3120764123364627e-14,
+      "RHF_dual_gap_fp": 5.551115123125783e-16,
+      "UHF_selected_gradient": 4.716720676387681e-12,
+      "triplet_lower_minus_singlet": -0.2218244198664211,
+      "triplet_minus_singlet": 0.08512570163712951,
+      "triplet_residual": 5.062910310510099e-11,
+      "singlet_residual": 1.0186876725561556e-10,
+      "FCI_matvecs": 15,
+      "spin_Hessian_quadratic_min": -0.12802095843283712,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.43129432437766013,
+          "residual": 1.0186876725561556e-10,
+          "matvecs": 15,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.20946990451123904,
+          "ritz": 0.5164200260147896,
+          "residual": 5.062910310510099e-11,
+          "matvecs": 12,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.47274417151392734,
+          "ritz": -0.13730578089992634,
+          "residual": 1.6543075454187357e-08,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.6822140760251664,
+          "ritz": 0.12390345358140034,
+          "residual": 6.355328553396276e-09,
+          "matvecs": 14,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.20946990451123904,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.13730578089992634,
+        "residual": 1.6543075454187357e-08,
+        "singlet": 0.12390345358140034,
+        "triplet": -0.13730578089992634
+      },
+      "UHF_starts": [
+        [
+          1.1102230246251565e-16,
+          0.0,
+          1.0000000000000002,
+          1.8275490989185076e-14
+        ],
+        [
+          -0.02784353773903142,
+          0.21218211836174306,
+          0.5716068256097483,
+          4.716720676387681e-12
+        ],
+        [
+          -0.0278435377390317,
+          0.2121821183860847,
+          0.5716068255693972,
+          1.942214801968822e-11
+        ],
+        [
+          -0.02784353773903142,
+          0.21218211836280543,
+          0.5716068256079861,
+          3.662534252174777e-12
+        ],
+        [
+          -0.027843537739031754,
+          0.2121821183551733,
+          0.5716068256206399,
+          1.1231719493834401e-11
+        ]
+      ],
+      "symmetric_half_splitting": 0.10473495225561924,
+      "symmetric_kinetic_half_difference": 0.12446084614716221
+    },
+    {
+      "label": "H2 R=5",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            5.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvdz",
+      "n": 10,
+      "singlet_dimension": 55,
+      "S_min": 0.25364025106142607,
+      "E_singlet": -1.2015038416501325,
+      "E_RHF": -1.0524243656065377,
+      "E_UHF_best": -1.1990589140885866,
+      "T_singlet": 0.9785674440546397,
+      "T_RHF": 0.6692224111782333,
+      "T_UHF_best": 0.9943351645617982,
+      "Tc_RHF": 0.3093450328764065,
+      "Tc_UHF_best": -0.0157677205071583,
+      "spin_overlap": 0.12064472815775139,
+      "energy_gap_scaled": 0.14907947604359473,
+      "RHF_residual": 9.391516762038826e-16,
+      "RHF_dual_gap_fp": -2.220446049250313e-16,
+      "UHF_selected_gradient": 1.0805058246367808e-13,
+      "triplet_lower_minus_singlet": -0.1942980899870393,
+      "triplet_minus_singlet": 0.0045810000526834704,
+      "triplet_residual": 8.977986509462976e-11,
+      "singlet_residual": 1.7273398873856313e-11,
+      "FCI_matvecs": 12,
+      "spin_Hessian_quadratic_min": -0.323480428547697,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.23796203610653793,
+          "residual": 1.7273398873856313e-11,
+          "matvecs": 12,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.04366394611949864,
+          "ritz": 0.2425430361592214,
+          "residual": 8.977986509462976e-11,
+          "matvecs": 8,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5476538841030251,
+          "ritz": -0.33322995208040435,
+          "residual": 7.131827880941051e-09,
+          "matvecs": 8,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5913178302225237,
+          "ritz": 0.013207915486398991,
+          "residual": 3.1680861812239733e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.04366394611949864,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.33322995208040435,
+        "residual": 7.131827880941051e-09,
+        "singlet": 0.013207915486398991,
+        "triplet": -0.33322995208040435
+      },
+      "UHF_starts": [
+        [
+          -5.551115123125783e-17,
+          0.0,
+          1.0,
+          2.5382379226186096e-15
+        ],
+        [
+          -0.14663454848204877,
+          0.3251127533835648,
+          0.12064472815775139,
+          1.0805058246367808e-13
+        ],
+        [
+          -0.1466345484820486,
+          0.3251127533836339,
+          0.1206447281576625,
+          2.823358357798027e-15
+        ],
+        [
+          -0.14663454848204865,
+          0.3251127533836208,
+          0.12064472815768064,
+          2.3182538990455615e-14
+        ],
+        [
+          -0.14663454848204865,
+          0.32511275338363543,
+          0.12064472815766085,
+          6.418926362507108e-16
+        ]
+      ],
+      "symmetric_half_splitting": 0.021831973059749266,
+      "symmetric_kinetic_half_difference": 0.06466899841841986
+    },
+    {
+      "label": "H2 R=5",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            5.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvtz",
+      "n": 28,
+      "singlet_dimension": 406,
+      "S_min": 0.08955607799991269,
+      "E_singlet": -1.2028847226365218,
+      "E_RHF": -1.0570493082468135,
+      "E_UHF_best": -1.200108263620208,
+      "T_singlet": 0.9780074258343081,
+      "T_RHF": 0.6601375026034282,
+      "T_UHF_best": 0.9955810555497472,
+      "Tc_RHF": 0.3178699232308799,
+      "Tc_UHF_best": -0.017573629715439076,
+      "spin_overlap": 0.12124007061216484,
+      "energy_gap_scaled": 0.1458354143897082,
+      "RHF_residual": 2.164617591792737e-12,
+      "RHF_dual_gap_fp": 0.0,
+      "UHF_selected_gradient": 2.2788448298993423e-13,
+      "triplet_lower_minus_singlet": -0.19612442914295225,
+      "triplet_minus_singlet": 0.004784778707797865,
+      "triplet_residual": 4.04476497787846e-11,
+      "singlet_residual": 2.1810714909531143e-11,
+      "FCI_matvecs": 14,
+      "spin_Hessian_quadratic_min": -0.3128608147789269,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.24121816045617084,
+          "residual": 2.1810714909531143e-11,
+          "matvecs": 14,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.04509373131321859,
+          "ritz": 0.2460029391639687,
+          "residual": 4.04476497787846e-11,
+          "matvecs": 10,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5436134385299186,
+          "ritz": -0.32400012969879455,
+          "residual": 1.7616778374744727e-08,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5887071698431372,
+          "ritz": 0.0016895074112990335,
+          "residual": 7.175715565945736e-09,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.04509373131321859,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.32400012969879455,
+        "residual": 1.7616778374744727e-08,
+        "singlet": 0.0016895074112990335,
+        "triplet": -0.32400012969879455
+      },
+      "UHF_starts": [
+        [
+          2.220446049250313e-16,
+          0.0,
+          0.9999999999999999,
+          6.121817766817522e-12
+        ],
+        [
+          -0.1430589553733946,
+          0.335443552946319,
+          0.12124007061216484,
+          2.2788448298993423e-13
+        ],
+        [
+          -0.14305895537339464,
+          0.33544355294645023,
+          0.12124007061196816,
+          3.8340989629423675e-14
+        ],
+        [
+          -0.14305895537339472,
+          0.3354435529464479,
+          0.12124007061204793,
+          1.9285782222485795e-13
+        ],
+        [
+          -0.1430589553733947,
+          0.3354435529462648,
+          0.12124007061199925,
+          4.5120722461308654e-13
+        ]
+      ],
+      "symmetric_half_splitting": 0.02254686565660946,
+      "symmetric_kinetic_half_difference": 0.06503464811067675
+    },
+    {
+      "label": "H2 R=5",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            5.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvqz",
+      "n": 60,
+      "singlet_dimension": 1830,
+      "S_min": 0.040210578368109484,
+      "E_singlet": -1.2033776383128758,
+      "E_RHF": -1.0583611263275685,
+      "E_UHF_best": -1.200378037716575,
+      "T_singlet": 0.9770798702823846,
+      "T_RHF": 0.6544882043114375,
+      "T_UHF_best": 0.995996631494402,
+      "Tc_RHF": 0.3225916659709469,
+      "Tc_UHF_best": -0.018916761212017574,
+      "spin_overlap": 0.12138008175056805,
+      "energy_gap_scaled": 0.1450165119853073,
+      "RHF_residual": 3.2977055400244553e-16,
+      "RHF_dual_gap_fp": 3.3306690738754696e-16,
+      "UHF_selected_gradient": 4.1824926198327774e-15,
+      "triplet_lower_minus_singlet": -0.19729404382247673,
+      "triplet_minus_singlet": 0.004911004503635713,
+      "triplet_residual": 1.932392010878497e-10,
+      "singlet_residual": 1.9140968976612665e-10,
+      "FCI_matvecs": 14,
+      "spin_Hessian_quadratic_min": -0.3097285847030813,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.24360107378014928,
+          "residual": 1.9140968976612665e-10,
+          "matvecs": 14,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.04630702995767255,
+          "ritz": 0.248512078283785,
+          "residual": 1.932392010878497e-10,
+          "matvecs": 10,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5426178820028139,
+          "ritz": -0.32129793360242664,
+          "residual": 3.254926529914053e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5889249119604865,
+          "ritz": -0.0022654340726635646,
+          "residual": 5.584215502449711e-09,
+          "matvecs": 13,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.04630702995767255,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.32129793360242664,
+        "residual": 5.584215502449711e-09,
+        "singlet": -0.0022654340726635646,
+        "triplet": -0.32129793360242664
+      },
+      "UHF_starts": [
+        [
+          0.0,
+          0.0,
+          1.0000000000000002,
+          8.615049031496171e-16
+        ],
+        [
+          -0.1420169113890065,
+          0.3415084271829645,
+          0.12138008175056805,
+          4.1824926198327774e-15
+        ],
+        [
+          -0.14201691138900657,
+          0.34150842718299934,
+          0.12138008175065165,
+          2.957953851798609e-13
+        ],
+        [
+          -0.14201691138900654,
+          0.3415084271829647,
+          0.12138008175056744,
+          7.0608994754644814e-15
+        ],
+        [
+          -0.14201691138900643,
+          0.34150842718296825,
+          0.12138008175057677,
+          4.047573920456389e-14
+        ]
+      ],
+      "symmetric_half_splitting": 0.023153514978836276,
+      "symmetric_kinetic_half_difference": 0.06624741652618832
+    },
+    {
+      "label": "H2 R=5",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            5.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "aug-cc-pvqz",
+      "n": 92,
+      "singlet_dimension": 4278,
+      "S_min": 0.0068263753322008415,
+      "E_singlet": -1.203647699246901,
+      "E_RHF": -1.0593059767787603,
+      "E_UHF_best": -1.2003843447431828,
+      "T_singlet": 0.9750228271882466,
+      "T_RHF": 0.648376540915842,
+      "T_UHF_best": 0.9957651612522285,
+      "Tc_RHF": 0.3266462862724045,
+      "Tc_UHF_best": -0.020742334063982015,
+      "spin_overlap": 0.12148714840284901,
+      "energy_gap_scaled": 0.14434172246814062,
+      "RHF_residual": 1.052347865014091e-15,
+      "RHF_dual_gap_fp": 2.220446049250313e-16,
+      "UHF_selected_gradient": 7.549538662483002e-15,
+      "triplet_lower_minus_singlet": -0.1978920693980721,
+      "triplet_minus_singlet": 0.005074563743162591,
+      "triplet_residual": 2.180999092800775e-11,
+      "singlet_residual": 1.240916238226889e-10,
+      "FCI_matvecs": 15,
+      "spin_Hessian_quadratic_min": -0.30669527913804656,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.24497364270278296,
+          "residual": 1.240916238226889e-10,
+          "matvecs": 15,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.047081573304710855,
+          "ritz": 0.25004820644594555,
+          "residual": 2.180999092800775e-11,
+          "matvecs": 12,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.541198882331035,
+          "ritz": -0.318675767500444,
+          "residual": 1.2457398302351774e-08,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5882804556357458,
+          "ritz": -0.005425136633763468,
+          "residual": 1.2475441423079283e-08,
+          "matvecs": 14,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.047081573304710855,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.318675767500444,
+        "residual": 1.2475441423079283e-08,
+        "singlet": -0.005425136633763468,
+        "triplet": -0.318675767500444
+      },
+      "UHF_starts": [
+        [
+          5.551115123125783e-17,
+          0.0,
+          1.0000000000000002,
+          3.3297290968656185e-15
+        ],
+        [
+          -0.14107836796442252,
+          0.3473886203363865,
+          0.12148714840284901,
+          7.549538662483002e-15
+        ],
+        [
+          -0.14107836796442266,
+          0.3473886203364902,
+          0.12148714840306733,
+          8.164993745164538e-13
+        ],
+        [
+          -0.1410783679644226,
+          0.3473886203363892,
+          0.12148714840285339,
+          2.612204280298889e-14
+        ],
+        [
+          -0.14107836796442255,
+          0.34738862033639917,
+          0.12148714840287199,
+          9.866733506813369e-14
+        ]
+      ],
+      "symmetric_half_splitting": 0.023540786652355594,
+      "symmetric_kinetic_half_difference": 0.06764288983290795
+    },
+    {
+      "label": "H2 R=7",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            7.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvdz",
+      "n": 10,
+      "singlet_dimension": 55,
+      "S_min": 0.29531826498303654,
+      "E_singlet": -1.141530306928047,
+      "E_RHF": -0.9347118030287029,
+      "E_UHF_best": -1.1414384681757768,
+      "T_singlet": 0.9973174051393184,
+      "T_RHF": 0.7153618340120962,
+      "T_UHF_best": 0.9982376993052411,
+      "Tc_RHF": 0.2819555711272221,
+      "Tc_UHF_best": -0.0009202941659228192,
+      "spin_overlap": 0.024507368549658414,
+      "energy_gap_scaled": 0.20681850389934414,
+      "RHF_residual": 1.9435446989327646e-15,
+      "RHF_dual_gap_fp": 2.220446049250313e-16,
+      "UHF_selected_gradient": 6.38148321467388e-16,
+      "triplet_lower_minus_singlet": -0.1429210710337495,
+      "triplet_minus_singlet": 0.00016979101551148346,
+      "triplet_residual": 1.5990230234363707e-10,
+      "singlet_residual": 2.6198511778257114e-12,
+      "FCI_matvecs": 12,
+      "spin_Hessian_quadratic_min": -0.41138401086432597,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.1511477524074537,
+          "residual": 2.6198511778257114e-12,
+          "matvecs": 12,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.008226681373704192,
+          "ritz": 0.1513175434229652,
+          "residual": 1.5990230234363707e-10,
+          "matvecs": 7,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5811611372656393,
+          "ritz": -0.4217584673489968,
+          "residual": 6.502754162693411e-10,
+          "matvecs": 8,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5893878186393435,
+          "ritz": -0.020435354124719494,
+          "residual": 1.6228872939989378e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.008226681373704192,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.4217584673489968,
+        "residual": 1.6228872939989378e-09,
+        "singlet": -0.020435354124719494,
+        "triplet": -0.4217584673489968
+      },
+      "UHF_starts": [
+        [
+          -5.551115123125783e-17,
+          0.0,
+          1.0000000000000002,
+          5.496874026390313e-15
+        ],
+        [
+          -0.2067266651470739,
+          0.2828758652931449,
+          0.024507368549658414,
+          6.38148321467388e-16
+        ],
+        [
+          -0.20672666514707394,
+          0.28287586529314446,
+          0.024507368549658463,
+          3.970486338569287e-16
+        ],
+        [
+          -0.2067266651470739,
+          0.2828758652931449,
+          0.02450736854965786,
+          4.127585739367479e-16
+        ],
+        [
+          -0.20672666514707394,
+          0.2828758652931448,
+          0.024507368549657852,
+          5.459745152248395e-16
+        ]
+      ],
+      "symmetric_half_splitting": 0.004113340686852096,
+      "symmetric_kinetic_half_difference": 0.019017090625356836
+    },
+    {
+      "label": "H2 R=7",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            7.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvtz",
+      "n": 28,
+      "singlet_dimension": 406,
+      "S_min": 0.09860775208706342,
+      "E_singlet": -1.1426058490082494,
+      "E_RHF": -0.9408483529674168,
+      "E_UHF_best": -1.1424934075879052,
+      "T_singlet": 0.998315717794831,
+      "T_RHF": 0.697115529608995,
+      "T_UHF_best": 0.9993318034749322,
+      "Tc_RHF": 0.3012001881858354,
+      "Tc_UHF_best": -0.0010160856801018081,
+      "spin_overlap": 0.025076054808723148,
+      "energy_gap_scaled": 0.20175749604083268,
+      "RHF_residual": 1.249856566798266e-11,
+      "RHF_dual_gap_fp": 1.1102230246251565e-16,
+      "UHF_selected_gradient": 2.13895337277278e-14,
+      "triplet_lower_minus_singlet": -0.1434444261784303,
+      "triplet_minus_singlet": 0.00017235656951297695,
+      "triplet_residual": 1.3227198394765098e-10,
+      "singlet_residual": 9.486085538341188e-11,
+      "FCI_matvecs": 13,
+      "spin_Hessian_quadratic_min": -0.3963117439487219,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.15197199008114534,
+          "residual": 9.486085538341188e-11,
+          "matvecs": 13,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.00852756390271503,
+          "ritz": 0.15214434665065832,
+          "residual": 1.3227198394765098e-10,
+          "matvecs": 9,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5709684624812225,
+          "ritz": -0.40856002239288725,
+          "residual": 6.444313190178742e-09,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5794960263839375,
+          "ritz": -0.03142380737495411,
+          "residual": 5.648533540077101e-09,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.00852756390271503,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.40856002239288725,
+        "residual": 6.444313190178742e-09,
+        "singlet": -0.03142380737495411,
+        "triplet": -0.40856002239288725
+      },
+      "UHF_starts": [
+        [
+          -3.3306690738754696e-16,
+          0.0,
+          1.0000000000000004,
+          3.5351406708848384e-11
+        ],
+        [
+          -0.20164505462048846,
+          0.3022162738659372,
+          0.025076054808723148,
+          2.13895337277278e-14
+        ],
+        [
+          -0.20164505462048843,
+          0.3022162738659361,
+          0.02507605480871915,
+          1.5604862090626113e-15
+        ],
+        [
+          -0.20164505462048846,
+          0.3022162738659372,
+          0.02507605480872215,
+          1.4651942828048678e-14
+        ],
+        [
+          -0.20164505462048854,
+          0.30221627386593664,
+          0.02507605480871904,
+          1.2244222066835567e-15
+        ]
+      ],
+      "symmetric_half_splitting": 0.004263781951357681,
+      "symmetric_kinetic_half_difference": 0.020155800401038176
+    },
+    {
+      "label": "H2 R=7",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            7.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvqz",
+      "n": 60,
+      "singlet_dimension": 1830,
+      "S_min": 0.04210281190355575,
+      "E_singlet": -1.1428944930349978,
+      "E_RHF": -0.9427718790434041,
+      "E_UHF_best": -1.142762645254442,
+      "T_singlet": 0.9985808124150005,
+      "T_RHF": 0.6853161183627436,
+      "T_UHF_best": 0.999705966272687,
+      "Tc_RHF": 0.3132646940522568,
+      "Tc_UHF_best": -0.0011251538576865783,
+      "spin_overlap": 0.025165484576860825,
+      "energy_gap_scaled": 0.20012261399159365,
+      "RHF_residual": 1.5952690736739846e-16,
+      "RHF_dual_gap_fp": -4.440892098500626e-15,
+      "UHF_selected_gradient": 2.6908092337306114e-15,
+      "triplet_lower_minus_singlet": -0.14381255426502815,
+      "triplet_minus_singlet": 0.0001773238188964299,
+      "triplet_residual": 3.9493935286943934e-11,
+      "singlet_residual": 5.915891795081043e-11,
+      "FCI_matvecs": 14,
+      "spin_Hessian_quadratic_min": -0.3910485130235549,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.15252982131027404,
+          "residual": 5.915891795081043e-11,
+          "matvecs": 14,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.008717267045245891,
+          "ritz": 0.15270714512917047,
+          "residual": 3.9493935286943934e-11,
+          "matvecs": 10,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.567234736872282,
+          "ritz": -0.4039514909660931,
+          "residual": 1.507037488972239e-08,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5759520039175279,
+          "ritz": -0.035572523219878194,
+          "residual": 4.848929255491227e-09,
+          "matvecs": 13,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.008717267045245891,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.4039514909660931,
+        "residual": 1.507037488972239e-08,
+        "singlet": -0.035572523219878194,
+        "triplet": -0.4039514909660931
+      },
+      "UHF_starts": [
+        [
+          1.1102230246251565e-16,
+          0.0,
+          1.0000000000000002,
+          6.082502070703667e-16
+        ],
+        [
+          -0.1999907662110379,
+          0.3143898479099434,
+          0.025165484576860825,
+          2.6908092337306114e-15
+        ],
+        [
+          -0.19999076621103792,
+          0.3143898479099416,
+          0.025165484576858216,
+          1.8584187450253177e-14
+        ],
+        [
+          -0.1999907662110379,
+          0.3143898479099423,
+          0.02516548457686066,
+          2.4196557598359922e-15
+        ],
+        [
+          -0.19999076621103784,
+          0.3143898479099436,
+          0.025165484576860436,
+          2.237961505071965e-15
+        ]
+      ],
+      "symmetric_half_splitting": 0.004358633522623001,
+      "symmetric_kinetic_half_difference": 0.02109596829216262
+    },
+    {
+      "label": "H2 R=7",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            7.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "aug-cc-pvqz",
+      "n": 92,
+      "singlet_dimension": 4278,
+      "S_min": 0.02604611983150216,
+      "E_singlet": -1.142945123285726,
+      "E_RHF": -0.9446743533027664,
+      "E_UHF_best": -1.1427677947802504,
+      "T_singlet": 0.9979756998102514,
+      "T_RHF": 0.672122872935282,
+      "T_UHF_best": 0.9994632741434496,
+      "Tc_RHF": 0.32585282687496936,
+      "Tc_UHF_best": -0.0014875743331982938,
+      "spin_overlap": 0.02522506991167113,
+      "energy_gap_scaled": 0.19827076998295962,
+      "RHF_residual": 9.97417746901691e-16,
+      "RHF_dual_gap_fp": -1.1102230246251565e-16,
+      "UHF_selected_gradient": 2.7978432740384763e-15,
+      "triplet_lower_minus_singlet": -0.1444964365832404,
+      "triplet_minus_singlet": 0.00019150223686315027,
+      "triplet_residual": 7.472735760614261e-11,
+      "singlet_residual": 9.867796653218975e-11,
+      "FCI_matvecs": 15,
+      "spin_Hessian_quadratic_min": -0.38457089975511266,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.15380020513714343,
+          "residual": 9.867796653218975e-11,
+          "matvecs": 15,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.009303768553903025,
+          "ritz": 0.15399170737400658,
+          "residual": 7.472735760614261e-11,
+          "matvecs": 11,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5629934825173716,
+          "ritz": -0.39825846809831666,
+          "residual": 9.754743955354276e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5722972510712746,
+          "ritz": -0.04071437739084893,
+          "residual": 1.6687996869278513e-08,
+          "matvecs": 14,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.009303768553903025,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.39825846809831666,
+        "residual": 1.6687996869278513e-08,
+        "singlet": -0.04071437739084893,
+        "triplet": -0.39825846809831666
+      },
+      "UHF_starts": [
+        [
+          1.1102230246251565e-16,
+          0.0,
+          1.0000000000000002,
+          2.2112023849486413e-15
+        ],
+        [
+          -0.1980934414774841,
+          0.32734040120816765,
+          0.02522506991167113,
+          2.7978432740384763e-15
+        ],
+        [
+          -0.19809344147748423,
+          0.3273404012081682,
+          0.025225069911668743,
+          2.053744698700291e-15
+        ],
+        [
+          -0.19809344147748414,
+          0.3273404012081683,
+          0.025225069911669798,
+          1.9549297129367734e-15
+        ],
+        [
+          -0.1980934414774842,
+          0.3273404012081682,
+          0.02522506991166802,
+          8.224778886454171e-15
+        ]
+      ],
+      "symmetric_half_splitting": 0.004651884276951734,
+      "symmetric_kinetic_half_difference": 0.02282393108707889
+    },
+    {
+      "label": "H2 R=9",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            9.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvdz",
+      "n": 10,
+      "singlet_dimension": 55,
+      "S_min": 0.3118238252011552,
+      "E_singlet": -1.1096738684794696,
+      "E_RHF": -0.8766869717912025,
+      "E_UHF_best": -1.1096703251312554,
+      "T_singlet": 0.998513970992326,
+      "T_RHF": 0.7449317271121478,
+      "T_UHF_best": 0.9985482973687607,
+      "Tc_RHF": 0.253582243880178,
+      "Tc_UHF_best": -3.43263764348567e-05,
+      "spin_overlap": 0.004252643238624175,
+      "energy_gap_scaled": 0.232986896688267,
+      "RHF_residual": 1.2396446656984148e-15,
+      "RHF_dual_gap_fp": 4.440892098500626e-16,
+      "UHF_selected_gradient": 6.507330125963445e-16,
+      "triplet_lower_minus_singlet": -0.11120273297270367,
+      "triplet_minus_singlet": 5.409468897779601e-06,
+      "triplet_residual": 2.0726558479707146e-11,
+      "singlet_residual": 7.542285444890149e-11,
+      "FCI_matvecs": 11,
+      "spin_Hessian_quadratic_min": -0.45575726974684583,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.11251370756848866,
+          "residual": 7.542285444890149e-11,
+          "matvecs": 11,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0013109745957849972,
+          "ritz": 0.11251911703738644,
+          "residual": 2.0726558479707146e-11,
+          "matvecs": 7,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5934967385407913,
+          "ritz": -0.4659156547550462,
+          "residual": 2.1951414148654977e-09,
+          "matvecs": 8,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5948077131365763,
+          "ritz": -0.028590664788669954,
+          "residual": 1.2431531584534618e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.0013109745957849972,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.4659156547550462,
+        "residual": 2.1951414148654977e-09,
+        "singlet": -0.028590664788669954,
+        "triplet": -0.4659156547550462
+      },
+      "UHF_starts": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.5058761049618467e-15
+        ],
+        [
+          -0.232983353340053,
+          0.2536165702566129,
+          0.004252643238624175,
+          6.507330125963445e-16
+        ],
+        [
+          -0.23298335334005296,
+          0.2536165702566129,
+          0.004252643238624619,
+          6.470764444394582e-16
+        ],
+        [
+          -0.232983353340053,
+          0.25361657025661277,
+          0.004252643238624619,
+          5.614221756032657e-16
+        ],
+        [
+          -0.2329833533400529,
+          0.25361657025661255,
+          0.004252643238624508,
+          5.271245316938278e-16
+        ]
+      ],
+      "symmetric_half_splitting": 0.0006554872978925541,
+      "symmetric_kinetic_half_difference": 0.003912720041305329
+    },
+    {
+      "label": "H2 R=9",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            9.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvtz",
+      "n": 28,
+      "singlet_dimension": 406,
+      "S_min": 0.10615433414839524,
+      "E_singlet": -1.1107397040614613,
+      "E_RHF": -0.8825395363165606,
+      "E_UHF_best": -1.1107326298111213,
+      "T_singlet": 0.9994915601099262,
+      "T_RHF": 0.7266258223546093,
+      "T_UHF_best": 0.9995393374605814,
+      "Tc_RHF": 0.27286573775531686,
+      "Tc_UHF_best": -4.777735065530919e-05,
+      "spin_overlap": 0.00476998148218091,
+      "energy_gap_scaled": 0.22820016774490062,
+      "RHF_residual": 1.7755216883276874e-11,
+      "RHF_dual_gap_fp": 3.3306690738754696e-16,
+      "UHF_selected_gradient": 9.619659732279475e-16,
+      "triplet_lower_minus_singlet": -0.11139483397449643,
+      "triplet_minus_singlet": 5.671057341533059e-06,
+      "triplet_residual": 1.4720633590812498e-11,
+      "singlet_residual": 3.286401464770526e-11,
+      "FCI_matvecs": 13,
+      "spin_Hessian_quadratic_min": -0.4412479615202016,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.11282150453612036,
+          "residual": 3.286401464770526e-11,
+          "matvecs": 13,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0014266705616239328,
+          "ritz": 0.11282717559346189,
+          "residual": 1.4720633590812498e-11,
+          "matvecs": 9,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5830752427722954,
+          "ritz": -0.45327046872292853,
+          "residual": 2.5545727257423043e-09,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5845019133339193,
+          "ritz": -0.03900743860704913,
+          "residual": 2.734303695714602e-09,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.0014266705616239328,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.45327046872292853,
+        "residual": 2.734303695714602e-09,
+        "singlet": -0.03900743860704913,
+        "triplet": -0.45327046872292853
+      },
+      "UHF_starts": [
+        [
+          1.6653345369377348e-16,
+          0.0,
+          1.0,
+          5.0219275506785376e-11
+        ],
+        [
+          -0.22819309349456068,
+          0.27291351510597217,
+          0.00476998148218091,
+          9.619659732279475e-16
+        ],
+        [
+          -0.22819309349456068,
+          0.2729135151059713,
+          0.004769981482181798,
+          1.0061389167914761e-15
+        ],
+        [
+          -0.2281930934945607,
+          0.2729135151059724,
+          0.004769981482181243,
+          1.4034858275414345e-15
+        ],
+        [
+          -0.22819309349456066,
+          0.2729135151059714,
+          0.00476998148218302,
+          1.290491007334192e-15
+        ]
+      ],
+      "symmetric_half_splitting": 0.0007133352808118554,
+      "symmetric_kinetic_half_difference": 0.004488176619914436
+    },
+    {
+      "label": "H2 R=9",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            9.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvqz",
+      "n": 60,
+      "singlet_dimension": 1830,
+      "S_min": 0.044511172231942155,
+      "E_singlet": -1.1110133390106676,
+      "E_RHF": -0.8845005552029283,
+      "E_UHF_best": -1.1110032694177367,
+      "T_singlet": 0.9998051818189658,
+      "T_RHF": 0.7136135867428764,
+      "T_UHF_best": 0.9998664025296002,
+      "Tc_RHF": 0.2861915950760895,
+      "Tc_UHF_best": -6.122071063430212e-05,
+      "spin_overlap": 0.004899190866616236,
+      "energy_gap_scaled": 0.22651278380773932,
+      "RHF_residual": 4.1286149883045587e-16,
+      "RHF_dual_gap_fp": -2.886579864025407e-15,
+      "UHF_selected_gradient": 1.5682781741358958e-15,
+      "triplet_lower_minus_singlet": -0.11152735919496205,
+      "triplet_minus_singlet": 5.498709358411902e-06,
+      "triplet_residual": 8.464757912638238e-11,
+      "singlet_residual": 2.2992775041567233e-11,
+      "FCI_matvecs": 14,
+      "spin_Hessian_quadratic_min": -0.4356630211532754,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.11301625194581423,
+          "residual": 2.2992775041567233e-11,
+          "matvecs": 14,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0014888927508521776,
+          "ritz": 0.11302175065517264,
+          "residual": 8.464757912638238e-11,
+          "matvecs": 9,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5787974420097184,
+          "ritz": -0.4484087305459289,
+          "residual": 1.2784081119789992e-08,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5802863347605706,
+          "ritz": -0.04295146308816583,
+          "residual": 2.450860110711606e-08,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.0014888927508521776,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.4484087305459289,
+        "residual": 2.450860110711606e-08,
+        "singlet": -0.04295146308816583,
+        "triplet": -0.4484087305459289
+      },
+      "UHF_starts": [
+        [
+          5.551115123125783e-17,
+          0.0,
+          1.0,
+          8.383404853606056e-16
+        ],
+        [
+          -0.22650271421480855,
+          0.2862528157867238,
+          0.004899190866616236,
+          1.5682781741358958e-15
+        ],
+        [
+          -0.22650271421480855,
+          0.28625281578672357,
+          0.004899190866616569,
+          1.4677824601351002e-15
+        ],
+        [
+          -0.22650271421480853,
+          0.286252815786726,
+          0.004899190866616902,
+          2.2810470990314606e-15
+        ],
+        [
+          -0.2265027142148085,
+          0.2862528157867237,
+          0.00489919086661779,
+          7.396655151953052e-15
+        ]
+      ],
+      "symmetric_half_splitting": 0.0007444463754259223,
+      "symmetric_kinetic_half_difference": 0.004911435615309573
+    },
+    {
+      "label": "H2 R=9",
+      "charges": [
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "H",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            9.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "aug-cc-pvqz",
+      "n": 92,
+      "singlet_dimension": 4278,
+      "S_min": 0.030495695643672303,
+      "E_singlet": -1.1110264455430636,
+      "E_RHF": -0.8867081490303751,
+      "E_UHF_best": -1.1110082573762055,
+      "T_singlet": 0.9994862685779075,
+      "T_RHF": 0.6957554189088383,
+      "T_UHF_best": 0.9996119133845368,
+      "Tc_RHF": 0.30373084966906927,
+      "Tc_UHF_best": -0.0001256448066292437,
+      "spin_overlap": 0.004964923475197829,
+      "energy_gap_scaled": 0.22431829651268861,
+      "RHF_residual": 3.1338416934992826e-15,
+      "RHF_dual_gap_fp": 0.0,
+      "UHF_selected_gradient": 2.5410586428415556e-14,
+      "triplet_lower_minus_singlet": -0.11182139294566609,
+      "triplet_minus_singlet": 6.0967722534388535e-06,
+      "triplet_residual": 4.181511705788596e-11,
+      "singlet_residual": 5.928323148503939e-11,
+      "FCI_matvecs": 15,
+      "spin_Hessian_quadratic_min": -0.4273308870392065,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 1,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 0.11347039844880871,
+          "residual": 5.928323148503939e-11,
+          "matvecs": 15,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0016490055031426198,
+          "ritz": 0.11347649522106215,
+          "residual": 4.181511705788596e-11,
+          "matvecs": 11,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5727738995958165,
+          "ritz": -0.4411731716339827,
+          "residual": 4.893330440613312e-09,
+          "matvecs": 10,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -0.5744229050989591,
+          "ritz": -0.04872058938498393,
+          "residual": 2.1436206474300513e-08,
+          "matvecs": 14,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.0016490055031426198,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.4411731716339827,
+        "residual": 2.1436206474300513e-08,
+        "singlet": -0.04872058938498393,
+        "triplet": -0.4411731716339827
+      },
+      "UHF_starts": [
+        [
+          0.0,
+          0.0,
+          1.0000000000000002,
+          9.066900854571306e-15
+        ],
+        [
+          -0.22430010834583025,
+          0.3038564944756985,
+          0.004964923475197829,
+          2.5410586428415556e-14
+        ],
+        [
+          -0.2243001083458302,
+          0.3038564944756983,
+          0.00496492347519622,
+          2.510094888527702e-15
+        ],
+        [
+          -0.22430010834583025,
+          0.30385649447569807,
+          0.004964923475197219,
+          9.965967528335823e-15
+        ],
+        [
+          -0.22430010834583028,
+          0.3038564944756982,
+          0.004964923475196386,
+          1.1904385155077992e-15
+        ]
+      ],
+      "symmetric_half_splitting": 0.000824502751571643,
+      "symmetric_kinetic_half_difference": 0.0057116142543328086
+    },
+    {
+      "label": "HeHH Yang",
+      "charges": [
+        2,
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "He",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            4.0,
+            1.05,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            4.0,
+            -1.05,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvdz",
+      "n": 15,
+      "singlet_dimension": 120,
+      "S_min": 0.1272044332894359,
+      "E_singlet": -3.8733228063452416,
+      "E_RHF": -3.8349994915027743,
+      "E_UHF_best": -3.8349994915027743,
+      "T_singlet": 2.7434048373929945,
+      "T_RHF": 2.7732981265734216,
+      "T_UHF_best": 2.7732981265734216,
+      "Tc_RHF": -0.029893289180428252,
+      "Tc_UHF_best": -0.029893289180428252,
+      "spin_overlap": 1.0,
+      "energy_gap_scaled": 0.03832331484246709,
+      "RHF_residual": 2.466241415747144e-12,
+      "RHF_dual_gap_fp": 0.0,
+      "UHF_selected_gradient": 6.9756666336513956e-12,
+      "triplet_lower_minus_singlet": -0.17483584609120228,
+      "triplet_minus_singlet": 0.07486229500669617,
+      "triplet_residual": 5.5609302983046604e-11,
+      "singlet_residual": 6.489804715757448e-11,
+      "FCI_matvecs": 13,
+      "spin_Hessian_quadratic_min": 0.02417083304523829,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 0,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 1.0831041075730492,
+          "residual": 6.489804715757448e-11,
+          "matvecs": 13,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.9082682614818469,
+          "ritz": 1.1579664025797454,
+          "residual": 5.5609302983046604e-11,
+          "matvecs": 9,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.45139469482685657,
+          "ritz": -0.018524079428733884,
+          "residual": 1.8892053516463985e-09,
+          "matvecs": 8,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -1.3596629563087035,
+          "ritz": 0.012482139898284495,
+          "residual": 4.568552007174487e-09,
+          "matvecs": 11,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.9082682614818469,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.018524079428733884,
+        "residual": 4.568552007174487e-09,
+        "singlet": 0.012482139898284495,
+        "triplet": -0.018524079428733884
+      },
+      "UHF_starts": [
+        [
+          -2.220446049250313e-16,
+          0.0,
+          1.0000000000000002,
+          6.9756666336513956e-12
+        ],
+        [
+          -1.1102230246251565e-15,
+          -6.373541694415508e-10,
+          0.9999999999999999,
+          6.579365424542028e-10
+        ],
+        [
+          -2.220446049250313e-16,
+          1.4330971964682249e-09,
+          0.9999999999999998,
+          1.45043623708359e-09
+        ],
+        [
+          -8.881784197001252e-16,
+          2.5797186609111122e-09,
+          0.9999999999999994,
+          2.6180580339526557e-09
+        ],
+        [
+          0.0,
+          1.9051791255719763e-09,
+          0.9999999999999998,
+          1.9311659078379354e-09
+        ],
+        [
+          -8.881784197001252e-16,
+          -8.546328089664712e-10,
+          0.9999999999999987,
+          2.947602673682908e-09
+        ]
+      ],
+      "symmetric_half_splitting": null,
+      "symmetric_kinetic_half_difference": null
+    },
+    {
+      "label": "HeHH Yang",
+      "charges": [
+        2,
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "He",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            4.0,
+            1.05,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            4.0,
+            -1.05,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvtz",
+      "n": 42,
+      "singlet_dimension": 903,
+      "S_min": 0.012557745564065505,
+      "E_singlet": -3.888308275212745,
+      "E_RHF": -3.843764432874705,
+      "E_UHF_best": -3.843764432874705,
+      "T_singlet": 2.7626138354657033,
+      "T_RHF": 2.7764623790979037,
+      "T_UHF_best": 2.7764623790979037,
+      "Tc_RHF": -0.013848543632200595,
+      "Tc_UHF_best": -0.013848543632200595,
+      "spin_overlap": 1.0,
+      "energy_gap_scaled": 0.044543842338039985,
+      "RHF_residual": 8.93190837610379e-14,
+      "RHF_dual_gap_fp": 4.440892098500626e-16,
+      "UHF_selected_gradient": 2.53734623719562e-13,
+      "triplet_lower_minus_singlet": -0.17698441011955723,
+      "triplet_minus_singlet": 0.0797032174851342,
+      "triplet_residual": 9.28391280958634e-11,
+      "singlet_residual": 1.0014514182964465e-10,
+      "FCI_matvecs": 14,
+      "spin_Hessian_quadratic_min": 0.01877429757679177,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 0,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 1.080286570558385,
+          "residual": 1.0014514182964465e-10,
+          "matvecs": 14,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.9033021604388278,
+          "ritz": 1.1599897880435193,
+          "residual": 9.28391280958634e-11,
+          "matvecs": 10,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5243519350328303,
+          "ritz": -0.023561290402200362,
+          "residual": 1.0866236445331432e-08,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -1.4276540954716581,
+          "ritz": 0.01038424173229559,
+          "residual": 5.7452374171975216e-09,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.9033021604388278,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.023561290402200362,
+        "residual": 1.0866236445331432e-08,
+        "singlet": 0.01038424173229559,
+        "triplet": -0.023561290402200362
+      },
+      "UHF_starts": [
+        [
+          -8.881784197001252e-16,
+          0.0,
+          1.0000000000000002,
+          2.53734623719562e-13
+        ],
+        [
+          4.884981308350689e-15,
+          1.153334316938981e-08,
+          0.9999999999997314,
+          3.68424016730928e-08
+        ],
+        [
+          -1.7763568394002505e-15,
+          1.6865353558159768e-10,
+          1.0000000000000002,
+          4.981020624139346e-08
+        ],
+        [
+          2.220446049250313e-16,
+          2.962106560033817e-09,
+          0.9999999999999983,
+          1.0604578667203356e-07
+        ],
+        [
+          7.327471962526033e-15,
+          -5.474977804453829e-09,
+          0.9999999999995914,
+          5.3329098052457894e-08
+        ],
+        [
+          -2.220446049250313e-16,
+          7.631641540939427e-09,
+          0.9999999999999977,
+          1.1595982256158092e-07
+        ]
+      ],
+      "symmetric_half_splitting": null,
+      "symmetric_kinetic_half_difference": null
+    },
+    {
+      "label": "HeHH Yang",
+      "charges": [
+        2,
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "He",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            4.0,
+            1.05,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            4.0,
+            -1.05,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "aug-cc-pvtz",
+      "n": 69,
+      "singlet_dimension": 2415,
+      "S_min": 0.00032204420052500427,
+      "E_singlet": -3.891658862456005,
+      "E_RHF": -3.84640866287193,
+      "E_UHF_best": -3.84640866287193,
+      "T_singlet": 2.753427701232236,
+      "T_RHF": 2.769646389151731,
+      "T_UHF_best": 2.769646389151731,
+      "Tc_RHF": -0.016218687919496752,
+      "Tc_UHF_best": -0.016218687919496752,
+      "spin_overlap": 1.0,
+      "energy_gap_scaled": 0.045250199584074835,
+      "RHF_residual": 4.532592998145741e-15,
+      "RHF_dual_gap_fp": 8.881784197001252e-16,
+      "UHF_selected_gradient": 1.84145709595726e-14,
+      "triplet_lower_minus_singlet": -0.17749973580721656,
+      "triplet_minus_singlet": 0.08226050413994357,
+      "triplet_residual": 4.9191562539781016e-11,
+      "singlet_residual": 1.7080385830267967e-10,
+      "FCI_matvecs": 14,
+      "spin_Hessian_quadratic_min": 0.02050391685058782,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 0,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 1.077424280487743,
+          "residual": 1.7080385830267967e-10,
+          "matvecs": 14,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.8999245446805264,
+          "ritz": 1.1596847846276865,
+          "residual": 4.9191562539781016e-11,
+          "matvecs": 11,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5270412096354637,
+          "ritz": -0.022239468618027763,
+          "residual": 1.567915456836552e-08,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -1.4269657543159902,
+          "ritz": 0.0131429114528148,
+          "residual": 1.0207505849646092e-08,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.8999245446805264,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.022239468618027763,
+        "residual": 1.567915456836552e-08,
+        "singlet": 0.0131429114528148,
+        "triplet": -0.022239468618027763
+      },
+      "UHF_starts": [
+        [
+          0.0,
+          0.0,
+          1.0000000000000002,
+          1.84145709595726e-14
+        ],
+        [
+          5.10702591327572e-15,
+          -2.3698136786265422e-09,
+          0.9999999999997344,
+          3.830483086812423e-08
+        ],
+        [
+          1.0658141036401503e-14,
+          -3.0846392995442784e-08,
+          0.9999999999996754,
+          1.5381453042660356e-07
+        ],
+        [
+          2.220446049250313e-15,
+          -1.409191741075233e-08,
+          0.9999999999999709,
+          1.285866177002617e-07
+        ],
+        [
+          2.220446049250313e-15,
+          2.5885414700610454e-08,
+          0.999999999999874,
+          2.816265845200445e-08
+        ],
+        [
+          3.441691376337985e-14,
+          -5.1653907817694744e-09,
+          0.9999999999983827,
+          7.93643725398183e-08
+        ]
+      ],
+      "symmetric_half_splitting": null,
+      "symmetric_kinetic_half_difference": null
+    },
+    {
+      "label": "HeHH Yang",
+      "charges": [
+        2,
+        1,
+        1
+      ],
+      "scaled_nuclear_positions": [
+        [
+          "He",
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            4.0,
+            1.05,
+            0.0
+          ]
+        ],
+        [
+          "H",
+          [
+            4.0,
+            -1.05,
+            0.0
+          ]
+        ]
+      ],
+      "scale": 1,
+      "basis": "cc-pvqz",
+      "n": 90,
+      "singlet_dimension": 4095,
+      "S_min": 0.002150607720217064,
+      "E_singlet": -3.892518771308281,
+      "E_RHF": -3.846078284648541,
+      "E_UHF_best": -3.846078284648541,
+      "T_singlet": 2.761251922934409,
+      "T_RHF": 2.7738005255547855,
+      "T_UHF_best": 2.7738005255547855,
+      "Tc_RHF": -0.012548602620376857,
+      "Tc_UHF_best": -0.012548602620376857,
+      "spin_overlap": 1.0,
+      "energy_gap_scaled": 0.0464404866597401,
+      "RHF_residual": 6.844960162529107e-14,
+      "RHF_dual_gap_fp": -8.881784197001252e-16,
+      "UHF_selected_gradient": 1.9365626044590356e-13,
+      "triplet_lower_minus_singlet": -0.176864858494584,
+      "triplet_minus_singlet": 0.08218415813308555,
+      "triplet_residual": 2.8231418688618348e-11,
+      "singlet_residual": 1.9326635863943936e-11,
+      "FCI_matvecs": 15,
+      "spin_Hessian_quadratic_min": 0.01944686948613931,
+      "UHF_selection_tol": 5e-11,
+      "UHF_selected_start": 0,
+      "Davidson": {
+        "singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "f*f",
+            "v*v",
+            "(f*v+v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.0,
+          "ritz": 1.0782492710621616,
+          "residual": 1.9326635863943936e-11,
+          "matvecs": 15,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(e0*e1-e1*e0)/sqrt(2)"
+          ],
+          "lower_bound_fp": 0.9013844125675776,
+          "ritz": 1.1604334291952472,
+          "residual": 2.8231418688618348e-11,
+          "matvecs": 11,
+          "requested_residual": 2e-10,
+          "lindep": 1e-25
+        },
+        "complement_triplet": {
+          "conv": true,
+          "sector": "antisymmetric",
+          "starts": [
+            "(f*v-v*f)/sqrt(2)"
+          ],
+          "lower_bound_fp": -0.5445085890515813,
+          "ritz": -0.0236486113696788,
+          "residual": 2.1238284574020827e-08,
+          "matvecs": 9,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        },
+        "complement_singlet": {
+          "conv": true,
+          "sector": "symmetric",
+          "starts": [
+            "(f*v+v*f)/sqrt(2)",
+            "v*v"
+          ],
+          "lower_bound_fp": -1.445893001619159,
+          "ritz": 0.01148268115664187,
+          "residual": 1.2343215566528803e-08,
+          "matvecs": 12,
+          "requested_residual": 3e-08,
+          "lindep": 1e-25
+        }
+      },
+      "triplet_lower_bound_fp": 0.9013844125675776,
+      "triplet_solved": true,
+      "GHF_complement": {
+        "estimated_bottom": -0.0236486113696788,
+        "residual": 2.1238284574020827e-08,
+        "singlet": 0.01148268115664187,
+        "triplet": -0.0236486113696788
+      },
+      "UHF_starts": [
+        [
+          -8.881784197001252e-16,
+          0.0,
+          1.0,
+          1.9365626044590356e-13
+        ],
+        [
+          4.440892098500626e-15,
+          -3.48988646869941e-08,
+          0.9999999999997854,
+          3.7633469027170174e-08
+        ],
+        [
+          1.509903313490213e-14,
+          -5.556933579953238e-09,
+          0.9999999999991855,
+          1.4026349027266151e-07
+        ],
+        [
+          -2.220446049250313e-16,
+          -7.122357814637326e-09,
+          0.9999999999999993,
+          1.9285757269129935e-07
+        ],
+        [
+          6.661338147750939e-15,
+          -1.4411566606753468e-08,
+          0.9999999999996606,
+          1.0778331255818018e-07
+        ],
+        [
+          2.6645352591003757e-15,
+          -7.9248816398092e-09,
+          0.9999999999999996,
+          2.521234502737814e-07
+        ]
+      ],
+      "symmetric_half_splitting": null,
+      "symmetric_kinetic_half_difference": null
+    }
+  ]
+}

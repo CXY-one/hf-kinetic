@@ -1,0 +1,5 @@
+'CLB.orbitalScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLB.closedMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLB.restrictedAttains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLB.uniform_all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLB.not_law' depends on axioms: [propext, Classical.choice, Quot.sound]

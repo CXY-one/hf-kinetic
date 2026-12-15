@@ -1,0 +1,175 @@
+[
+  {
+    "key": "yang",
+    "path": "sources\\yang.pdf",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample/fe8dcb528a3a4959706dd4ad8aac9df32611b3a0/hf-three-clamped-coulomb-nuclei.pdf",
+    "sha256": "a4918222a52d3241e0415a42095f31999ed62fe8814cff2305368056d6398be2"
+  },
+  {
+    "key": "ynuc",
+    "path": "sources\\ynuc.pdf",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample/fe8dcb528a3a4959706dd4ad8aac9df32611b3a0/nuclear-coulomb/HF_Nuclear_Coulomb_counterexample.pdf",
+    "sha256": "4ddad74885f45d29941c491f3fd5914cbb976bb6c574558e2bae10f51f20ee34"
+  },
+  {
+    "key": "ynum",
+    "path": "sources\\ynum.pdf",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample/fe8dcb528a3a4959706dd4ad8aac9df32611b3a0/physical-candidates/HF_Physical_Candidates.pdf",
+    "sha256": "cf5ad989755c556624e4975b719abce487e06784103766e3038fe3a84c2d5222"
+  },
+  {
+    "key": "yexp",
+    "path": "sources\\yexp.pdf",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample/fe8dcb528a3a4959706dd4ad8aac9df32611b3a0/explicit-counterexample/Hartree_Fock_explicit_counterexample.pdf",
+    "sha256": "2f05e35f4c0a5a395123256dc4ad3531dcebfdc0b2f75dd36effd66c709c9988"
+  },
+  {
+    "key": "yh2",
+    "path": "work\\yh2.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample/fe8dcb528a3a4959706dd4ad8aac9df32611b3a0/supplements/h2-dissociation-ghf.md",
+    "sha256": "458d19efde7b7069b3184b06b358e08b6397eacf17e08f142abd0e1592b95bf6"
+  },
+  {
+    "key": "ycert",
+    "path": "work\\ycert.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample/fe8dcb528a3a4959706dd4ad8aac9df32611b3a0/supplements/continuum-certification.md",
+    "sha256": "5ced2e4c10ac283575cd392b63808b74c1d4bad287ecee215c93bfd0e7e3f4a9"
+  },
+  {
+    "key": "yrad",
+    "path": "work\\yrad.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample/fe8dcb528a3a4959706dd4ad8aac9df32611b3a0/supplements/spherical-fixed-potential.md",
+    "sha256": "353bccc82ae0657e2cd07f27edde58580e54b61bb720dcc58b365128a8312f7f"
+  },
+  {
+    "key": "fei",
+    "path": "sources\\fei.pdf",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/felixfei-research/hartree-fock-kinetic-energy/bf9a8fdc7e2da840493507e7551129034e34aa7f/preprint.pdf",
+    "sha256": "0036dea00ab5cf8789aa1501bdca7481447664c183a0fb49039eb46ee1e14801"
+  },
+  {
+    "key": "feis",
+    "path": "sources\\feis.pdf",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/felixfei-research/hartree-fock-kinetic-energy/bf9a8fdc7e2da840493507e7551129034e34aa7f/supplement.pdf",
+    "sha256": "dad8de60fd4cc8bb3bd6bf58f25b0532baa613af1a97a6799253f922e28b0f39"
+  },
+  {
+    "key": "feilean",
+    "path": "work\\feilean.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/felixfei-research/hartree-fock-kinetic-energy/bf9a8fdc7e2da840493507e7551129034e34aa7f/lean/Research/HFFullCounterexample.lean",
+    "sha256": "a6e3fa6b0f4a570a4f0d5051d6e84b2e03bcc0afb0960bf352f4dbb4b28fbf10"
+  },
+  {
+    "key": "feinum",
+    "path": "work\\feinum.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/felixfei-research/hartree-fock-kinetic-energy/bf9a8fdc7e2da840493507e7551129034e34aa7f/numerics/README.md",
+    "sha256": "70a8d02f66681d24169566bbe244620ce52348f0b4f5c3e54764ed4ed6e9b8bd"
+  },
+  {
+    "key": "feicite",
+    "path": "work\\feicite.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/felixfei-research/hartree-fock-kinetic-energy/bf9a8fdc7e2da840493507e7551129034e34aa7f/CITATION.cff",
+    "sha256": "edc07220957573e9ab31c88d60cb42fc90c44930e6cc42dc493b685647ee3ae3"
+  },
+  {
+    "key": "feiaudit",
+    "path": "work\\feiaudit.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/felixfei-research/hartree-fock-kinetic-energy/bf9a8fdc7e2da840493507e7551129034e34aa7f/lean/BatchAxiomAudit.lean",
+    "sha256": "868925d02941821b724db33e4824b14f543896b61655ef496ded86bcf7ac7ebb"
+  },
+  {
+    "key": "radial",
+    "path": "work\\radial.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/hyperammonemia/hartree-fock-kinetic-witness/72cdb9d4ffee96e9950abc108c72ac92d5817945/continuum-witness.md",
+    "sha256": "72c0334dd49c70ac944622a35cb66f84557ee92d1d7f358b92d54fd01e501432"
+  },
+  {
+    "key": "radaudit",
+    "path": "work\\radaudit.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/hyperammonemia/hartree-fock-kinetic-witness/72cdb9d4ffee96e9950abc108c72ac92d5817945/independent-review.md",
+    "sha256": "c9132b7bd41ebd0b41b90fa96f15437026ff7b4fe41a507348c1d065cd682a5e"
+  },
+  {
+    "key": "radformal",
+    "path": "work\\radformal.txt",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/hyperammonemia/hartree-fock-kinetic-witness/72cdb9d4ffee96e9950abc108c72ac92d5817945/VERIFICATION.md",
+    "sha256": "ce44bd700caaa2c4ddf84415f6bcf196ffe433b99929ae9ef39e145b4c9d7001"
+  },
+  {
+    "key": "zen24720823",
+    "path": "sources\\zen24720823.json",
+    "status": 200,
+    "url": "https://zenodo.org/api/records/24720823",
+    "sha256": "7309a5240a73ea5fc8508d8bab98d70a71baefd15c529c1af886073522d49d2b"
+  },
+  {
+    "key": "dc24720823",
+    "path": "sources\\dc24720823.json",
+    "status": 200,
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.24720823",
+    "sha256": "0c48cf1ce307c6e256b04e3270a6fa692f22b7447e6f6a44eca9fcc730064c40"
+  },
+  {
+    "key": "zen24751095",
+    "path": "sources\\zen24751095.json",
+    "status": 200,
+    "url": "https://zenodo.org/api/records/24751095",
+    "sha256": "46d2b0711367f3002df1842dfe0dd6285a654001a34b748de0b5793a7a7518d4"
+  },
+  {
+    "key": "dc24751095",
+    "path": "sources\\dc24751095.json",
+    "status": 200,
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.24751095",
+    "sha256": "cdf413fca8365ca745b93f38062d618860c2a7114431a3c6979f220d56fedbdc"
+  },
+  {
+    "key": "dcrel",
+    "path": "sources\\dcrel.json",
+    "status": 200,
+    "url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier:10.1063/5.0105684&page[size]=50",
+    "sha256": "6dbe2942378381b10da5475e2ad7031c2bfcf93f603773dee994c50090f4094b"
+  },
+  {
+    "key": "dcname",
+    "path": "sources\\dcname.json",
+    "status": 200,
+    "url": "https://api.datacite.org/dois?query=titles.title:%22Hartree-Fock%20kinetic%22&page[size]=60",
+    "sha256": "84cf81d12b369395a31394ee3f6ac22c921cf0bc80e7f3bc346165ccb1cb1a54"
+  },
+  {
+    "key": "zenq",
+    "status": 400,
+    "url": "https://zenodo.org/api/records?q=title:%22Hartree-Fock%20kinetic%22&size=50"
+  },
+  {
+    "key": "refs",
+    "path": "sources\\refs.json",
+    "status": 200,
+    "url": "https://api.openalex.org/works/W4297879066",
+    "sha256": "83500936298a29ae27fbaf550a3553efb06b0813ba4cf4cb8824bd5a9aa77134"
+  },
+  {
+    "key": "gp_arxiv",
+    "path": "sources\\gp_arxiv.pdf",
+    "status": 200,
+    "url": "https://arxiv.org/pdf/2204.11952",
+    "sha256": "d739be722e979ae0c42adae4b899161bc8fed6ce40505eb291381e69111a03f5"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "result": "PASS",
+  "lean_mode": "replay",
+  "lean": {
+    "lean": {
+      "public": 72,
+      "DECLARATIONS": 1512,
+      "THEOREMS": 1226
+    },
+    "three": {
+      "public": 53,
+      "DECLARATIONS": 156,
+      "THEOREMS": 99
+    },
+    "Fei": {
+      "source_and_config": 135,
+      "archive_compared_this_run": true
+    },
+    "Fei_archive_audit": {
+      "DECLARATIONS": 5746,
+      "THEOREMS": 4427
+    }
+  },
+  "records": {
+    "lattice": 21720,
+    "four_site": 144,
+    "1D_scan": 630,
+    "1D_probe": 36,
+    "3D_rows_including_repeats": 613,
+    "Davidson_calls": 890,
+    "Davidson_conv_false": 0,
+    "radial_3D": 12,
+    "hooke_grids": 57
+  },
+  "fresh_certificates": true,
+  "full_numerics": false
+}

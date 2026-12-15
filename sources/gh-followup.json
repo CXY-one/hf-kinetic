@@ -1,0 +1,474 @@
+[
+  {
+    "q": "\"Hartree-Fock\" \"kinetic\" \"counterexample\"",
+    "url": "https://api.github.com/search/repositories?q=%22Hartree-Fock%22+%22kinetic%22+%22counterexample%22+in%3Aname%2Cdescription%2Creadme&per_page=60",
+    "status": 200,
+    "n": 12,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/felixfei-research/hartree-fock-kinetic-energy",
+        "A Coulomb counterexample to the kinetic-energy conjecture"
+      ],
+      [
+        "https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample",
+        "Research manuscript and supporting checks for a symmetry-preserving two-electron Hartree–Fock kinetic-energy counterexample in local confining potentials."
+      ],
+      [
+        "https://github.com/hyperammonemia/hartree-fock-kinetic-witness",
+        "Proposed continuum counterexample to the Hartree-Fock kinetic-energy conjecture of Crisostomo, Levy and Burke. Analytic derivation, audit and partial Lean verification."
+      ],
+      [
+        "https://github.com/HandsomeSteven666/HandsomeSteven666",
+        null
+      ],
+      [
+        "https://github.com/hyllios/lean_dft",
+        "Density-functional theory in lean"
+      ],
+      [
+        "https://github.com/MoriyaSuwako2524/CHEM179-PC",
+        null
+      ],
+      [
+        "https://github.com/northriv/equipoise",
+        null
+      ],
+      [
+        "https://github.com/ahmedkerouat/black-hole-papers",
+        "automated list of black hole papers using arxiv api."
+      ],
+      [
+        "https://github.com/xiyin137/PhysicsLogic",
+        null
+      ],
+      [
+        "https://github.com/davidmdrpi/geometrodynamics",
+        "Geometrodynamics bulk antipodal mechanics. Simulates theoretical physics model where General Relativity reproduces Quantum Electrodynamics by modeling stable particles as non-orientable wormholes (matter/antimatter) and photons as gravitational waves focusing at global antipodal locations."
+      ],
+      [
+        "https://github.com/once-ere/7plus1",
+        "7+1 spacetime; claude-opus-5.5 'helps', but DO NOT TRUST anything from Claude, on its own. Claude gives many warnings like \"While checking the note I found a few claude slips ...\""
+      ],
+      [
+        "https://github.com/CYandYue/Auto-Get-Papers-pro",
+        null
+      ]
+    ]
+  },
+  {
+    "q": "hartree-fock-kinetic",
+    "url": "https://api.github.com/search/repositories?q=hartree-fock-kinetic+in%3Aname%2Cdescription%2Creadme&per_page=60",
+    "status": 200,
+    "n": 286,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/ifilot/pyqint",
+        "An Educational Hartree-Fock Code in Python: Transparent Implementation of Gaussian-Type Integrals, SCF Procedures, and Geometry Optimization"
+      ],
+      [
+        "https://github.com/theochem/tinydft",
+        "A minimalistic atomic Density Functional Theory (DFT) code"
+      ],
+      [
+        "https://github.com/ipudu/SCFpy",
+        "🎉 Simple restricted Hartree-Fock code in Python"
+      ],
+      [
+        "https://github.com/OpenJAC/JenaAtomicCalculator.jl",
+        "A Julia package for relativistic atomic structure, processes and cascades -- from bound states to the continuum."
+      ],
+      [
+        "https://github.com/JFurness1/AtomicOrbitals",
+        "A python module implementing accurate Hartree-Fock Slater orbitals for atoms under spherical symmetry."
+      ],
+      [
+        "https://github.com/pwborthwick/harpy",
+        "Hartree-Fock Python"
+      ],
+      [
+        "https://github.com/XanaduAI/GradDFT",
+        "GradDFT is a JAX-based library enabling the differentiable design and experimentation of exchange-correlation functionals using machine learning techniques."
+      ],
+      [
+        "https://github.com/CMU-MS-DAS-Modern-Programming-Mini/HF_SCF_Assignment",
+        null
+      ],
+      [
+        "https://github.com/OpenSourceMolecularModeling/OpenSourceMolecularModeling.github.io",
+        "Catalog of Open Source Molecular Modeling Projects"
+      ],
+      [
+        "https://github.com/ifilot/hfhsl2021",
+        "Exercises for the Hartree-Fock Workshop for the Han-sur-Lesse Winterschool of 2021"
+      ],
+      [
+        "https://github.com/Yasuaki-Ito/GANSU",
+        "GPU Accelerated Numerical Simulation Utility for Quantum Chemistry"
+      ],
+      [
+        "https://github.com/mg607/PeriodicWave",
+        "Neural Network Variational Monte Carlo for Solids"
+      ],
+      [
+        "https://github.com/MARLEY-MC/marley",
+        "A Monte Carlo event generator for tens-of-MeV neutrino-nucleus interactions"
+      ],
+      [
+        "https://github.com/quantechsimulations/CP-AFQMC",
+        "The method implements the imaginary-time evolution of a trial state towards the ground state. Here we simulate the Triangular Fermi-Hubbard model projecting the ground state from a Generalized-Hartree Fock wave function."
+      ],
+      [
+        "https://github.com/LCPQ/qcmath",
+        "Mathematica modules for electronic structure calculations"
+      ],
+      [
+        "https://github.com/stephen-quiton/fsec",
+        "Finite Size Error Correction (fsec) methods for PySCF PBC calculations. "
+      ],
+      [
+        "https://github.com/sail-sg/d4ft",
+        "A JAX library for Density Functional Theory."
+      ],
+      [
+        "https://github.com/YuChenSSR/Physics-Lecture-notes",
+        "Lectures on Theoretical Physics (from birth to dearth)"
+      ],
+      [
+        "https://github.com/brianz98/A-Fortran-Electronic-Structure-Program",
+        "An optimised, parallelised applet that performs electronic structure calculations up to the completely renormalized CCSD(T) (CR-CCSD(T)) theory level."
+      ],
+      [
+        "https://github.com/lenhanpham/ScaleCMD-binary",
+        "ScaleCMD (Scalable Engine for Chemistry, Materials, and Drug Discovery) performs Hartree–Fock, Kohn–Sham DFT, and post–Hartree–Fock calculations. Supports RHF, UHF, ROHF, and RKS/UKS; MP2 and CCSD(T) correlation energies; density functional theory; implicit solvation; geometry optimization; harmonic frequency analysis and thermochemistry."
+      ],
+      [
+        "https://github.com/pwborthwick/harpy-gu",
+        "grown-up version of harpy"
+      ],
+      [
+        "https://github.com/yaasshh09/AtomSim",
+        null
+      ],
+      [
+        "https://github.com/ESEberhard/ML4DFT",
+        "Exceeding double-hybrid accuracy at meta-GGA cost by transferring chemical accuracy from wavefunction methods to DFT. A performant JAX pipeline for machine-learned exchange-correlation functionals and Hamiltonian prediction for SCF acceleration, bundling my PhD research into one actively maintained package."
+      ],
+      [
+        "https://github.com/pwborthwick/projects",
+        "odds and ends"
+      ],
+      [
+        "https://github.com/kYangLi/aimspy",
+        "AimsPy – A lightweight Python interface for fhiaims for scripting, post‑processing, and visualization of multiphysics simulation data."
+      ],
+      [
+        "https://github.com/humeniuka/becke_multicenter_integration",
+        "Numerical molecular integrals on Becke's multicenter grids"
+      ],
+      [
+        "https://github.com/peter-juritz/computational-chemistry",
+        "Hartree-Fock calculations and molecular viewer implemented in python."
+      ],
+      [
+        "https://github.com/qmlCoder/rswfn",
+        null
+      ],
+      [
+        "https://github.com/pwborthwick/kspy-lda",
+        "Density Functional Theory Integration Grid and Local Density Approximation"
+      ],
+      [
+        "https://github.com/fronzi/DFT-from-scratch-tutorial",
+        null
+      ],
+      [
+        "https://github.com/milosz-martynow/qBlock",
+        "Easy in maintenance software to study electronic structure of atomic systems via SCF process, including Hartree-Fock and Density Functional Theory."
+      ],
+      [
+        "https://github.com/qcryptly/chemical-machines",
+        "Biophysics and Drug Design Platform + Notebook "
+      ],
+      [
+        "https://github.com/nottanush-24/Implementation-of-the-Hartree-Fock-method",
+        "A minimal implementation of the Hartree-Fock method for molecules using Gaussian basis functions."
+      ],
+      [
+        "https://github.com/nfaguirrec/apmolpro",
+        "APMOLPRO is an interface between the APMO code and the electronic structure package MOLPRO"
+      ],
+      [
+        "https://github.com/felixfei-research/hartree-fock-kinetic-energy",
+        "A Coulomb counterexample to the kinetic-energy conjecture"
+      ],
+      [
+        "https://github.com/DalKachori/quantum-self-consistent-field",
+        "A GPU-accelerated Hartree–Fock solver for the 2D H2 molecule, implemented from scratch with CuPy and FFT-based methods."
+      ],
+      [
+        "https://github.com/ExaPsi/IQCP",
+        "Browser-native quantum chemistry: RHF, LDA, B3LYP, B3LYP-D3(BJ) with analytical gradients, geometry optimization, PES scans, Hessians, IR/Raman spectra, and RRHO thermochemistry. Pure Rust → WebAssembly, validated against PySCF 2.11.0 across 108 systems with sub-microhartree accuracy."
+      ],
+      [
+        "https://github.com/hyperammonemia/hartree-fock-kinetic-witness",
+        "Proposed continuum counterexample to the Hartree-Fock kinetic-energy conjecture of Crisostomo, Levy and Burke. Analytic derivation, audit and partial Lean verification."
+      ],
+      [
+        "https://github.com/AndrewKL/JackSolver",
+        "A Hartree Fock Implementation"
+      ],
+      [
+        "https://github.com/corinwagen/venice-hartree-fock",
+        "a simple Hartree–Fock model of Venice"
+      ],
+      [
+        "https://github.com/GabriellaDiGenova/educational-hartree-fock-code",
+        null
+      ],
+      [
+        "https://github.com/Aiyush666/-The-Hartree-Fock-self-consistent-field-SCF-procedure.",
+        "[local path redacted]"
+      ],
+      [
+        "https://github.com/mcweeny-qc/03_HF_claude_code",
+        null
+      ],
+      [
+        "https://github.com/ananyabarthakur/HartreeFock",
+        "Hartree Fock Solver"
+      ],
+      [
+        "https://github.com/Sucheta-chem/Hartree-Fock",
+        null
+      ],
+      [
+        "https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample",
+        "Research manuscript and supporting checks for a symmetry-preserving two-electron Hartree–Fock kinetic-energy counterexample in local confining potentials."
+      ],
+      [
+        "https://github.com/AndyDanian/PPESC",
+        "Response Calculation (Spectral Equations) and Electronic Integrals"
+      ],
+      [
+        "https://github.com/1996wu/2024SciComProCoder-exercise",
+        null
+      ],
+      [
+        "https://github.com/the-matter-lab/librint",
+        null
+      ],
+      [
+        "https://github.com/anthonykondi/1D-Hubbard-Chain-Hartree-Fock",
+        "Hartree-Fock self-consistent field solver for the 1-dimensional Hubbard chain (periodic boundary conditions)."
+      ],
+      [
+        "https://github.com/rentruewang/hartree-fork",
+        "Hartree Fock method"
+      ],
+      [
+        "https://github.com/rbhan/Hartree-Fock-Procedure",
+        null
+      ],
+      [
+        "https://github.com/jaxon-smith-8225/qchem_core",
+        null
+      ],
+      [
+        "https://github.com/tuvabaltzersen/Hartree-Fock-applied-on-two-molecular-structures",
+        null
+      ],
+      [
+        "https://github.com/LanHoang2302/h2_hamiltonian_from_scratch",
+        "Quantum chemistry: H2 Hamiltonian from scratch (STO-3G, RHF, FCI, 4-qubit Pauli decomposition)"
+      ],
+      [
+        "https://github.com/lin-lin/Quantum290",
+        "Quantum 290 Seminar from 2020 Fall  - ongoing"
+      ],
+      [
+        "https://github.com/zia-lab/qdef",
+        "Crystal-field calculations for point defects in crystals."
+      ],
+      [
+        "https://github.com/Byte-framework/Hartree-Fock",
+        "Through this code, I have demonstrated an implementation of the self-consistent field method. The test case used here is that of  a water molecule with bond-length of 1.1 Å and a bond angle of 104.0 deg with STO-3G basis set."
+      ],
+      [
+        "https://github.com/Gibeom-KIM-02/hf",
+        "Repository for midterm project ( computational materials science )"
+      ],
+      [
+        "https://github.com/acasavilca/hartree-fock-from-scratch",
+        "A from-scratch implementation of the Restricted Hartree-Fock (RHF) Self-Consistent Field procedure in Python"
+      ]
+    ]
+  },
+  {
+    "q": "\"kinetic-energy conjecture\"",
+    "url": "https://api.github.com/search/repositories?q=%22kinetic-energy+conjecture%22+in%3Aname%2Cdescription%2Creadme&per_page=60",
+    "status": 200,
+    "n": 2,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/felixfei-research/hartree-fock-kinetic-energy",
+        "A Coulomb counterexample to the kinetic-energy conjecture"
+      ],
+      [
+        "https://github.com/hyperammonemia/hartree-fock-kinetic-witness",
+        "Proposed continuum counterexample to the Hartree-Fock kinetic-energy conjecture of Crisostomo, Levy and Burke. Analytic derivation, audit and partial Lean verification."
+      ]
+    ]
+  },
+  {
+    "q": "\"Crisostomo-Levy-Burke\"",
+    "url": "https://api.github.com/search/repositories?q=%22Crisostomo-Levy-Burke%22+in%3Aname%2Cdescription%2Creadme&per_page=60",
+    "status": 200,
+    "n": 2,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/felixfei-research/hartree-fock-kinetic-energy",
+        "A Coulomb counterexample to the kinetic-energy conjecture"
+      ],
+      [
+        "https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample",
+        "Research manuscript and supporting checks for a symmetry-preserving two-electron Hartree–Fock kinetic-energy counterexample in local confining potentials."
+      ]
+    ]
+  },
+  {
+    "q": "\"three clamped\" hartree",
+    "url": "https://api.github.com/search/repositories?q=%22three+clamped%22+hartree+in%3Aname%2Cdescription%2Creadme&per_page=60",
+    "status": 200,
+    "n": 1,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample",
+        "Research manuscript and supporting checks for a symmetry-preserving two-electron Hartree–Fock kinetic-energy counterexample in local confining potentials."
+      ]
+    ]
+  },
+  {
+    "q": "\"kinetic\" \"Hooke\" \"conjecture\"",
+    "url": "https://api.github.com/search/repositories?q=%22kinetic%22+%22Hooke%22+%22conjecture%22+in%3Aname%2Cdescription%2Creadme&per_page=60",
+    "status": 200,
+    "n": 6,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/manjunath5496/Timeline-of-scientific-discoveries",
+        "\"Books are the carriers of civilization. Without books, history is silent, literature is dumb, science is crippled, thought and speculation at a standstill. They are engines of change, windows on the world, lighthouses erected in the sea of time.\" ― BARBARA WERTHEIM TUCHMAN"
+      ],
+      [
+        "https://github.com/SVVenugopalRao/Timeline-of-scientific-discoveries",
+        "\"Books are the carriers of civilization. Without books, history is silent, literature is dumb, science is crippled, thought and speculation at a standstill. They are engines of change, windows on the world, lighthouses erected in the sea of time.\" ― BARBARA WERTHEIM TUCHMAN"
+      ],
+      [
+        "https://github.com/cuvisofthub/awesome-calculators",
+        "collection of calculator"
+      ],
+      [
+        "https://github.com/johnchan713/maths_physics_showcase",
+        "maths and physics programming functions and utilities across a wide domain of functions in C++"
+      ],
+      [
+        "https://github.com/acadforms1-jpg/Acad-Forms-",
+        null
+      ],
+      [
+        "https://github.com/smenjas/history-notes",
+        "My notes on natural history, science, and technology."
+      ]
+    ]
+  },
+  {
+    "q": "\"Hartree Fock\" \"positive\" \"dimer\" energy sign",
+    "url": "https://api.github.com/search/repositories?q=%22Hartree+Fock%22+%22positive%22+%22dimer%22+energy+sign+in%3Aname%2Cdescription%2Creadme&per_page=60",
+    "status": 200,
+    "n": 13,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/hyllios/lean_dft",
+        "Density-functional theory in lean"
+      ],
+      [
+        "https://github.com/santhosh-omlabs/fragmented-mol-simulation",
+        "Fragment-based quantum chemistry on NH3 and water clusters (6-31G): embedding + SQD on a simulator, a gateway emulator and IBM hardware, tested against free classical baselines. A worked, reproducible study with negative results."
+      ],
+      [
+        "https://github.com/marm314/scGXB_py",
+        null
+      ],
+      [
+        "https://github.com/zhaixiaoyi001/TSCF",
+        null
+      ],
+      [
+        "https://github.com/emberian/magmatter",
+        "A chemistry of magnetic monopoles: the bound-state calculation that decides whether it exists."
+      ],
+      [
+        "https://github.com/HemanthHaridas/planck-refactored",
+        "A modern C++23 quantum chemistry package featuring Hartree–Fock, DFT/TDDFT, MP2, arbitrary-order coupled cluster, CASSCF/RASSCF, FCI and FCIQMC, with symbolic CC equation generation, symmetry-adapted integral engines, analytic gradients, geometry optimization, vibrational spectroscopy, PCM solvation and RESP charge fitting."
+      ],
+      [
+        "https://github.com/huangli712/Feynman",
+        "A non-equilibrium quantum many-body perturbation theory toolkit"
+      ],
+      [
+        "https://github.com/LashSesh/qso",
+        "Validated quantum simulation in pure Rust, with Python bindings and a command-line tool."
+      ],
+      [
+        "https://github.com/wanghaisheng/wearable-device-arxiv-paper-daily",
+        "track latest research on wearable device area"
+      ],
+      [
+        "https://github.com/northriv/equipoise",
+        null
+      ],
+      [
+        "https://github.com/shawncalvinsnelling/shawncalvinsnelling",
+        "GitHub profile README for Shawn Calvin Snelling and the AXZ / Axezent AI research ecosystem."
+      ],
+      [
+        "https://github.com/YuzeHao2023/daily-arxiv-ai4physics",
+        "🎓Automatically Update AI4Physics Papers Daily using Github Actions"
+      ]
+    ]
+  },
+  {
+    "q": "\"kinetic energy\" \"Crisostomo\"",
+    "url": "https://api.github.com/search/repositories?q=%22kinetic+energy%22+%22Crisostomo%22+in%3Aname%2Cdescription%2Creadme&per_page=60",
+    "status": 200,
+    "n": 3,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/felixfei-research/hartree-fock-kinetic-energy",
+        "A Coulomb counterexample to the kinetic-energy conjecture"
+      ],
+      [
+        "https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample",
+        "Research manuscript and supporting checks for a symmetry-preserving two-electron Hartree–Fock kinetic-energy counterexample in local confining potentials."
+      ],
+      [
+        "https://github.com/hyperammonemia/hartree-fock-kinetic-witness",
+        "Proposed continuum counterexample to the Hartree-Fock kinetic-energy conjecture of Crisostomo, Levy and Burke. Analytic derivation, audit and partial Lean verification."
+      ]
+    ]
+  }
+]

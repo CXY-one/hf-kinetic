@@ -1,0 +1,176 @@
+✔ [2810/2819] Built Research.HFGlobalCore (5.4s)
+✔ [2811/2828] Built Research.HFCoulombForm (6.7s)
+✔ [2815/2837] Built Research.HFDilation (5.2s)
+✔ [2820/2837] Built Research.HFSobolev (12s)
+✔ [2821/2847] Built Research.HFSecondOrderCore (7.9s)
+✔ [2826/2847] Built Research.HFCompactSpectral (4.4s)
+✔ [2827/2850] Built Research.HFLocalization (5.9s)
+✔ [2828/2852] Built Research.HFBirmanSchwinger (6.0s)
+✔ [2829/2852] Built Research.HFResonance (6.1s)
+✔ [2830/2891] Built Research.HFPhysicalClass (4.2s)
+✔ [2833/2891] Built Research.HFCompactGap (5.5s)
+✔ [2835/2946] Built Research.HF (4.1s)
+✔ [2839/2946] Built Research.HFCutoff (11s)
+✔ [2840/2946] Built Research.HFBirmanSchwingerGap (4.5s)
+✔ [2841/2946] Built Research.HFMollification (7.5s)
+✔ [2842/2946] Built Research.HFFormExtension (5.1s)
+✔ [2843/2946] Built Research.HFZeroGradient (5.3s)
+✔ [2844/2946] Built Research.HFSobolevCompactness (13s)
+✔ [2845/2946] Built Research.HFDiamagnetic (16s)
+✔ [2846/2946] Built Research.HFTwoElectronForms (8.0s)
+✔ [2847/2946] Built Research.HFCoulombInteraction (38s)
+✔ [2848/2946] Built Research.HFDilationVariational (5.2s)
+✔ [2849/2946] Built Research.HFSobolevComposition (24s)
+✔ [2850/2946] Built Research.HFCoulombOperator (44s)
+✔ [2851/2946] Built Research.HFSlaterDomain (19s)
+✔ [2852/2946] Built Research.HFCoulombSeparation (6.5s)
+✔ [2853/2946] Built Research.HFLogarithmicChain (5.5s)
+✔ [2854/2946] Built Research.HFCoulombCompactness (16s)
+✔ [2855/2946] Built Research.HFTranslation (5.8s)
+✔ [2856/2946] Built Research.HFNonlinear (34s)
+✔ [2857/2946] Built Research.HFTwoElectronOperator (54s)
+✔ [2858/2946] Built Research.HFWedgeDomain (12s)
+✔ [2859/2946] Built Research.HFCoulombTrial (9.6s)
+✔ [2860/2946] Built Research.HFVariationalCoefficient (4.4s)
+✔ [2861/2946] Built Research.HFSpatialIsometry (8.7s)
+✔ [2862/2946] Built Research.HFNuclearContinuity (19s)
+✔ [2863/2946] Built Research.HFSlaterEnergy (14s)
+✔ [2864/2946] Built Research.HFCoulombGroundState (31s)
+✔ [2865/2946] Built Research.HFCoulombPositivity (16s)
+✔ [2866/2946] Built Research.HFClusterSeparation (29s)
+✔ [2867/2946] Built Research.HFUnboundedCoulomb (23s)
+✔ [2868/2946] Built Research.HFCoulombReal (4.3s)
+✔ [2869/2946] Built Research.HFExactResponse (90s)
+✔ [2870/2946] Built Research.HFCoulombGap (25s)
+✔ [2871/2946] Built Research.HFRealComponents (5.5s)
+✔ [2872/2946] Built Research.HFCoulombLogEstimate (18s)
+✔ [2873/2946] Built Research.HFGroundContinuity (23s)
+✔ [2874/2946] Built Research.HFJointRegularity (16s)
+✔ [2875/2946] Built Research.HFCoulombStrictPositivity (8.4s)
+✔ [2876/2946] Built Research.HFCoulombSimplicity (24s)
+✔ [2877/2946] Built Research.HFOneBodyDilation (8.0s)
+✔ [2878/2946] Built Research.HFEnergyDerivatives (3.6s)
+✔ [2879/2946] Built Research.HFCoordinateSymmetry (10s)
+✔ [2880/2946] Built Research.HFCoulombMixing (6.0s)
+✔ [2881/2946] Built Research.HFTaylorUniqueness (3.0s)
+✔ [2882/2946] Built Research.HFExactJoint (10s)
+✔ [2883/2946] Built Research.HFTrimerBalance (9.4s)
+✔ [2884/2946] Built Research.HFVirtualSpace (74s)
+✔ [2885/2946] Built Research.HFPhysicalMinimum (17s)
+✔ [2886/2946] Built Research.HFActualGround (13s)
+✔ [2887/2946] Built Research.HFFormRepresentation (50s)
+✔ [2888/2946] Built Research.HFTensorSpectral (50s)
+✔ [2889/2946] Built Research.HFSpinSymmetry (29s)
+✔ [2890/2946] Built Research.HFFormResolvent (6.2s)
+✔ [2891/2946] Built Research.HFKineticGraph (20s)
+✔ [2892/2946] Built Research.HFGroundGeometry (24s)
+✔ [2893/2946] Built Research.HFDoubleExcitation (24s)
+✔ [2894/2946] Built Research.HFExactSpinSymmetry (20s)
+✔ [2895/2946] Built Research.HFClosedShell (9.2s)
+✔ [2896/2946] Built Research.HFBalancedCluster (21s)
+✔ [2897/2946] Built Research.HFClosedShellResponse (18s)
+✔ [2898/2946] Built Research.HFJointPhysical (52s)
+✔ [2899/2946] Built Research.HFExactPhysicalSpace (73s)
+✔ [2900/2946] Built Research.HFFrameDilation (7.5s)
+✔ [2901/2946] Built Research.HFProductResponse (21s)
+✔ [2902/2946] Built Research.HFAnalyticOrbital (11s)
+✔ [2903/2946] Built Research.HFJointKinetic (3.3s)
+✔ [2904/2946] Built Research.HFBalancedProfiles (18s)
+✔ [2905/2946] Built Research.HFExactMinimum (9.9s)
+✔ [2906/2946] Built Research.HFClusterReconstruction (7.7s)
+✔ [2907/2946] Built Research.HFReferenceInteraction (17s)
+✔ [2908/2946] Built Research.HFExactJointPhysical (37s)
+✔ [2909/2946] Built Research.HFClusterLowMode (36s)
+✔ [2910/2946] Built Research.HFExactJointKinetic (3.0s)
+✔ [2911/2946] Built Research.HFPhysicalTrial (29s)
+✔ [2912/2946] Built Research.HFExactProtection (48s)
+✔ [2913/2946] Built Research.HFIntrinsicCoefficient (23s)
+✔ [2914/2946] Built Research.HFTrialResponse (23s)
+✔ [2915/2946] Built Research.HFDomainDilation (10s)
+✔ [2916/2946] Built Research.HFIntrinsicRegularity (3.2s)
+✔ [2917/2946] Built Research.HFSpatialCoulomb (17s)
+✔ [2918/2946] Built Research.HFDetunedGap (52s)
+✔ [2919/2946] Built Research.HFMinimizerKinetic (3.4s)
+✔ [2920/2946] Built Research.HFProtectedDilation (10s)
+✔ [2921/2946] Built Research.HFCorrelationKinetic (3.4s)
+✔ [2922/2946] Built Research.HFCorrelationBounds (20s)
+✔ [2923/2946] Built Research.HFMinimizerBound (3.3s)
+✔ [2924/2946] Built Research.HFRationalKinetic (4.9s)
+✔ [2925/2946] Built Research.HFIntegerScaling (4.0s)
+✔ [2926/2946] Built Research.HFDetunedResponse (27s)
+✔ [2927/2946] Built Research.HFSpatialSymmetry (37s)
+✔ [2928/2946] Built Research.HFSpatialDilation (4.8s)
+✔ [2929/2946] Built Research.HFTrialGeometry (47s)
+✔ [2930/2946] Built Research.HFExactOperator (47s)
+✔ [2931/2946] Built Research.HFRationalResonance (7.6s)
+✔ [2932/2946] Built Research.HFActualCoefficientDrop (23s)
+✔ [2933/2946] Built Research.HFScaledPaperGeometry (3.5s)
+✔ [2934/2946] Built Research.HFExactIsolation (78s)
+✔ [2935/2946] Built Research.HFFullCounterexample (3.8s)
+ℹ [2938/2946] Replayed Triad.FourCentre
+info: Triad/FourCentre.lean:133:0: 'CLB.orbitalScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad/FourCentre.lean:134:0: 'CLB.closedMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad/FourCentre.lean:135:0: 'CLB.restrictedAttains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad/FourCentre.lean:136:0: 'CLB.uniform_all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad/FourCentre.lean:137:0: 'CLB.not_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2939/2946] Built Triad.Resonance (5.0s)
+✔ [2940/2946] Built Triad.Detuned (3.9s)
+✔ [2941/2946] Built Triad.Drop (7.6s)
+✔ [2942/2946] Built Triad.Margin (3.3s)
+✔ [2943/2946] Built Triad.Physical (3.2s)
+✔ [2944/2946] Built Triad.Result (2.0s)
+ℹ [2945/2946] Built Triad (90s)
+info: Triad.lean:6:0: 'Triad.Ratio.isolated_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:7:0: 'Triad.Ratio.detune' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:8:0: 'Triad.Ratio.uniform_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:9:0: 'Triad.Ratio.rational_trial_in_open_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:10:0: 'Triad.Ratio.arbitrary_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:11:0: 'CLB.orbitalScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:12:0: 'CLB.closedMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:13:0: 'CLB.restrictedAttains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:14:0: 'CLB.uniform_all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:15:0: 'CLB.not_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:16:0: 'Triad.Ratio.ha' does not depend on any axioms
+info: Triad.lean:17:0: 'Triad.Ratio.leftNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:18:0: 'Triad.Ratio.leftPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:19:0: 'Triad.Ratio.rightNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:20:0: 'Triad.Ratio.rightPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:21:0: 'Triad.Ratio.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:22:0: 'Triad.Ratio.somePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:23:0: 'Triad.Ratio.positive' does not depend on any axioms
+info: Triad.lean:24:0: 'Triad.Ratio.cast_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:25:0: 'Triad.cluster_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:26:0: 'Triad.cluster_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:27:0: 'Triad.continuous_cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:28:0: 'Triad.continuous_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:29:0: 'Triad.cluster_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:30:0: 'Triad.geometry_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:31:0: 'Triad.geometry_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:32:0: 'Triad.geometry_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:33:0: 'Triad.Ratio.right_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:34:0: 'Triad.Ratio.right_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:35:0: 'Triad.Ratio.right_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:36:0: 'Triad.Ratio.right_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:37:0: 'Triad.Ratio.right_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:38:0: 'Triad.Ratio.atomic_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:39:0: 'Triad.Ratio.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:40:0: 'Triad.Ratio.steep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:41:0: 'Triad.Ratio.small_repulsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:42:0: 'Triad.Ratio.chosen_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:43:0: 'Triad.Ratio.physical_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:44:0: 'Triad.Ratio.physical_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:45:0: 'Triad.Ratio.physical_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:46:0: 'Triad.Ratio.physical_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:47:0: 'Triad.Ratio.three_centres' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:48:0: 'Triad.Ratio.continuous_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:49:0: 'Triad.Ratio.half_mass_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:50:0: 'Triad.Ratio.resonant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:51:0: 'Triad.ExplicitShell.orbitalScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:52:0: 'Triad.ExplicitShell.closedMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:53:0: 'Triad.ExplicitShell.restrictedAttains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:54:0: 'Triad.site_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:55:0: 'Triad.project_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:56:0: 'Triad.any_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:57:0: 'Triad.counterexample_432' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triad.lean:58:0: 'Triad.not_fixedFieldLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2946 jobs).

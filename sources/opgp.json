@@ -1,0 +1,83 @@
+[
+    {
+        "oci": "06011482755-06504454924",
+        "citing": "omid:br/06011482755 doi:10.1063/5.0255324 openalex:W4409270931",
+        "cited": "omid:br/06504454924 openalex:W4386254973 doi:10.1021/acs.jctc.3c00529",
+        "creation": "2025-04-08",
+        "timespan": "P1Y7M10D",
+        "journal_sc": "no",
+        "author_sc": "no"
+    },
+    {
+        "oci": "06023046987-06504454924",
+        "citing": "omid:br/06023046987 arxiv:2412.14945",
+        "cited": "omid:br/06504454924 openalex:W4386254973 doi:10.1021/acs.jctc.3c00529",
+        "creation": "2025",
+        "timespan": "P1Y",
+        "journal_sc": "no",
+        "author_sc": "no"
+    },
+    {
+        "oci": "06029562688-06504454924",
+        "citing": "omid:br/06029562688 pmid:40197591",
+        "cited": "omid:br/06504454924 openalex:W4386254973 doi:10.1021/acs.jctc.3c00529",
+        "creation": "2025",
+        "timespan": "P1Y",
+        "journal_sc": "no",
+        "author_sc": "no"
+    },
+    {
+        "oci": "0607637492-06504454924",
+        "citing": "omid:br/0607637492 openalex:W4408863915 doi:10.1021/acs.jpclett.4c03593",
+        "cited": "omid:br/06504454924 openalex:W4386254973 doi:10.1021/acs.jctc.3c00529",
+        "creation": "2025-03-26",
+        "timespan": "P1Y6M26D",
+        "journal_sc": "no",
+        "author_sc": "no"
+    },
+    {
+        "oci": "0609075549-06504454924",
+        "citing": "omid:br/0609075549 openalex:W4410580538 doi:10.1021/acs.jctc.5c00348",
+        "cited": "omid:br/06504454924 openalex:W4386254973 doi:10.1021/acs.jctc.3c00529",
+        "creation": "2025-05-21",
+        "timespan": "P1Y8M22D",
+        "journal_sc": "no",
+        "author_sc": "no"
+    },
+    {
+        "oci": "06104795417-06504454924",
+        "citing": "omid:br/06104795417 openalex:W4400925656 doi:10.1021/acs.jctc.4c00787",
+        "cited": "omid:br/06504454924 openalex:W4386254973 doi:10.1021/acs.jctc.3c00529",
+        "creation": "2024-07-23",
+        "timespan": "P0Y10M24D",
+        "journal_sc": "yes",
+        "author_sc": "no"
+    },
+    {
+        "oci": "06290612586-06504454924",
+        "citing": "omid:br/06290612586 openalex:W4394873706 doi:10.1063/5.0196650",
+        "cited": "omid:br/06504454924 openalex:W4386254973 doi:10.1021/acs.jctc.3c00529",
+        "creation": "2024-04-17",
+        "timespan": "P0Y7M19D",
+        "journal_sc": "no",
+        "author_sc": "no"
+    },
+    {
+        "oci": "06330552758-06504454924",
+        "citing": "omid:br/06330552758 openalex:W4396732038 doi:10.1021/acs.jpca.4c00788",
+        "cited": "omid:br/06504454924 openalex:W4386254973 doi:10.1021/acs.jctc.3c00529",
+        "creation": "2024-05-08",
+        "timespan": "P0Y8M9D",
+        "journal_sc": "no",
+        "author_sc": "no"
+    },
+    {
+        "oci": "06904477864-06504454924",
+        "citing": "omid:br/06904477864 openalex:W4396692770 doi:10.1103/physrevb.109.195120",
+        "cited": "omid:br/06504454924 openalex:W4386254973 doi:10.1021/acs.jctc.3c00529",
+        "creation": "2024-05-07",
+        "timespan": "P0Y8M8D",
+        "journal_sc": "no",
+        "author_sc": "no"
+    }
+]

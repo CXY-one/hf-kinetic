@@ -1,0 +1,11 @@
+name = "clb_triad"
+version = "1.0.0"
+defaultTargets = ["Triad"]
+leanOptions = {warningAsError = true}
+
+[[require]]
+name = "partialResearchVerification"
+path = "../vendor/fei"
+
+[[lean_lib]]
+name = "Triad"

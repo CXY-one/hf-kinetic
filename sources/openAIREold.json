@@ -1,0 +1,796 @@
+{
+  "response" : {
+    "header" : {
+      "query" : {
+        "$" : "(oaftype exact result) and (resulttypeid exact publication) and (pid exact \"10.1063/5.0105684\")"
+      },
+      "locale" : {
+        "$" : "en_US"
+      },
+      "size" : {
+        "$" : 10
+      },
+      "page" : {
+        "$" : 1
+      },
+      "total" : {
+        "$" : 1
+      },
+      "fields" : null
+    },
+    "results" : {
+      "result" : [ {
+        "header" : {
+          "dri:objIdentifier" : {
+            "$" : "doi_dedup___::c099bb19568b837239277a4afa3825fa"
+          },
+          "dri:dateOfCollection" : {
+            "$" : "2026-12-14"
+          },
+          "dri:dateOfTransformation" : {
+            "$" : "2026-12-14"
+          }
+        },
+        "metadata" : {
+          "oaf:entity" : {
+            "@xsi:schemaLocation" : "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+            "oaf:result" : {
+              "collectedfrom" : [ {
+                "@id" : "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+                "@name" : "Datacite"
+              }, {
+                "@id" : "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+                "@name" : "Crossref"
+              }, {
+                "@id" : "opendoar____::8b6dd7db9af49e67306feb59a8bdc52c",
+                "@name" : "Europe PubMed Central"
+              }, {
+                "@id" : "opendoar____::6f4922f45568161a8cdf4ad2299f6d23",
+                "@name" : "arXiv.org e-Print Archive"
+              } ],
+              "originalId" : [ {
+                "$" : "10.1063/5.0105684"
+              }, {
+                "$" : "50|doiboost____|c099bb19568b837239277a4afa3825fa"
+              }, {
+                "$" : "50|datacite____::be1da4e7f1c66ebff22dc54794334a4b"
+              }, {
+                "$" : "10.48550/arxiv.2206.11372"
+              }, {
+                "$" : 36272792
+              }, {
+                "$" : "50|od________18::6b6f1d622d6d0ac2634faec5645b1e38"
+              }, {
+                "$" : "oai:arXiv.org:2206.11372"
+              } ],
+              "pid" : [ {
+                "@classid" : "doi",
+                "@classname" : "Digital Object Identifier",
+                "@schemeid" : "dnet:pid_types",
+                "@schemename" : "dnet:pid_types",
+                "$" : "10.1063/5.0105684"
+              }, {
+                "@classid" : "doi",
+                "@classname" : "Digital Object Identifier",
+                "@schemeid" : "dnet:pid_types",
+                "@schemename" : "dnet:pid_types",
+                "$" : "10.48550/arxiv.2206.11372"
+              }, {
+                "@classid" : "pmid",
+                "@classname" : "PubMed ID",
+                "@schemeid" : "dnet:pid_types",
+                "@schemename" : "dnet:pid_types",
+                "$" : 36272792
+              }, {
+                "@classid" : "arXiv",
+                "@classname" : "arXiv",
+                "@schemeid" : "dnet:pid_types",
+                "@schemename" : "dnet:pid_types",
+                "$" : "2206.11372"
+              } ],
+              "measure" : [ {
+                "@class" : "C5",
+                "@id" : "influence",
+                "@score" : "2.2192967E-9"
+              }, {
+                "@class" : "C4",
+                "@id" : "popularity",
+                "@score" : "4.386512E-9"
+              }, {
+                "@class" : "C5",
+                "@id" : "influence_alt",
+                "@score" : 5
+              }, {
+                "@class" : "C5",
+                "@id" : "citationCount",
+                "@score" : 5
+              }, {
+                "@class" : "C4",
+                "@id" : "popularity_alt",
+                "@score" : "1.608"
+              }, {
+                "@class" : "C4",
+                "@id" : "impulse",
+                "@score" : 5
+              } ],
+              "title" : {
+                "@classid" : "main title",
+                "@classname" : "main title",
+                "@schemeid" : "dnet:dataCite_title",
+                "@schemename" : "dnet:dataCite_title",
+                "$" : "Can the Hartree–Fock kinetic energy exceed the exact kinetic energy?"
+              },
+              "bestaccessright" : {
+                "@classid" : "OPEN",
+                "@classname" : "Open Access",
+                "@schemeid" : "dnet:access_modes",
+                "@schemename" : "dnet:access_modes"
+              },
+              "creator" : [ {
+                "@name" : "S.",
+                "@rank" : 1,
+                "@surname" : "Crisostomo",
+                "$" : "S. Crisostomo"
+              }, {
+                "@name" : "M.",
+                "@rank" : 2,
+                "@surname" : "Levy",
+                "$" : "M. Levy"
+              }, {
+                "@name" : "K.",
+                "@rank" : 3,
+                "@surname" : "Burke",
+                "$" : "K. Burke"
+              } ],
+              "dateofacceptance" : {
+                "$" : "2022-10-21"
+              },
+              "description" : {
+                "$" : "<jats:p>The Hartree–Fock (HF) approximation has been an important tool for quantum-chemical calculations since its earliest appearance in the late 1920s and remains the starting point of most single-reference methods in use today. Intuition suggests that the HF kinetic energy should not exceed the exact kinetic energy; but no proof of this conjecture exists, despite a near century of development. Beginning from a generalized virial theorem derived from scaling considerations, we derive a general expression for the kinetic energy difference that applies to all systems. For any atom or ion, this trivially reduces to the well-known result that the total energy is the negative of the kinetic energy and, since correlation energies are never positive, proves the conjecture in this case. Similar considerations apply to molecules at their equilibrium bond lengths. We use highly precise calculations on Hooke’s atom (two electrons in a parabolic well) to test the conjecture in a nontrivial case and to parameterize the difference between density functional and HF quantities, but find no violations of the conjecture.</jats:p>"
+              },
+              "subject" : [ {
+                "@classid" : "keyword",
+                "@classname" : "keyword",
+                "@schemeid" : "dnet:subject_classification_typologies",
+                "@schemename" : "dnet:subject_classification_typologies",
+                "$" : "Chemical Physics (physics.chem-ph)"
+              }, {
+                "@classid" : "keyword",
+                "@classname" : "keyword",
+                "@schemeid" : "dnet:subject_classification_typologies",
+                "@schemename" : "dnet:subject_classification_typologies",
+                "$" : "Chemical Physics"
+              }, {
+                "@classid" : "FOS",
+                "@classname" : "Fields of Science and Technology classification",
+                "@schemeid" : "dnet:subject_classification_typologies",
+                "@schemename" : "dnet:subject_classification_typologies",
+                "$" : "0103 physical sciences"
+              }, {
+                "@classid" : "keyword",
+                "@classname" : "keyword",
+                "@schemeid" : "dnet:subject_classification_typologies",
+                "@schemename" : "dnet:subject_classification_typologies",
+                "$" : "FOS: Physical sciences"
+              }, {
+                "@classid" : "FOS",
+                "@classname" : "Fields of Science and Technology classification",
+                "@schemeid" : "dnet:subject_classification_typologies",
+                "@schemename" : "dnet:subject_classification_typologies",
+                "$" : "01 natural sciences"
+              } ],
+              "language" : {
+                "@classid" : "eng",
+                "@classname" : "English",
+                "@schemeid" : "dnet:languages",
+                "@schemename" : "dnet:languages"
+              },
+              "relevantdate" : {
+                "@classid" : "issued",
+                "@classname" : "issued",
+                "@schemeid" : "dnet:dataCite_date",
+                "@schemename" : "dnet:dataCite_date",
+                "$" : "2022-10-21"
+              },
+              "publisher" : {
+                "$" : "AIP Publishing"
+              },
+              "source" : {
+                "$" : "Crossref"
+              },
+              "resulttype" : {
+                "@classid" : "publication",
+                "@classname" : "publication",
+                "@schemeid" : "dnet:result_typologies",
+                "@schemename" : "dnet:result_typologies"
+              },
+              "resourcetype" : {
+                "@classid" : "publication",
+                "@classname" : "publication",
+                "@schemeid" : "dnet:result_typologies",
+                "@schemename" : "dnet:result_typologies"
+              },
+              "isgreen" : {
+                "$" : true
+              },
+              "isindiamondjournal" : {
+                "$" : false
+              },
+              "publiclyfunded" : {
+                "$" : false
+              },
+              "journal" : {
+                "@eissn" : "1089-7690",
+                "@issn" : "0021-9606",
+                "@vol" : 157,
+                "$" : "The Journal of Chemical Physics"
+              },
+              "datainfo" : {
+                "inferred" : {
+                  "$" : false
+                },
+                "deletedbyinference" : {
+                  "$" : false
+                },
+                "trust" : {
+                  "$" : "0.900"
+                },
+                "inferenceprovenance" : {
+                  "$" : "null"
+                },
+                "provenanceaction" : {
+                  "@classid" : "sysimport:crosswalk:entityregistry",
+                  "@classname" : "Harvested",
+                  "@schemeid" : "dnet:provenanceActions",
+                  "@schemename" : "dnet:provenanceActions"
+                }
+              },
+              "rels" : {
+                "rel" : [ {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "sysimport:dedup",
+                  "@trust" : "0.900",
+                  "to" : {
+                    "@class" : "merges",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "publication",
+                    "$" : "pmid________::a8297f066d5d9d697e93c174f7892c67"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::16acc098246d57857f586ea7f4c66bfd"
+                  },
+                  "legalname" : {
+                    "$" : "University of California"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "sysimport:dedup",
+                  "@trust" : "0.900",
+                  "to" : {
+                    "@class" : "merges",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "publication",
+                    "$" : "doi_________::be1da4e7f1c66ebff22dc54794334a4b"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::c0de832f829b2399c48a3645b66eed94"
+                  },
+                  "legalname" : {
+                    "$" : "University of California"
+                  },
+                  "legalshortname" : {
+                    "$" : "UC"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "sysimport:dedup",
+                  "@trust" : "0.900",
+                  "to" : {
+                    "@class" : "merges",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "publication",
+                    "$" : "doi_dedup___::be1da4e7f1c66ebff22dc54794334a4b"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.7348",
+                  "to" : {
+                    "@class" : "isProducedBy",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "project",
+                    "$" : "nsf_________::d32c607659c9b97773c6895c9adb6146"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "result:organization:openaireinference",
+                  "@trust" : "1.0",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "openorgs____::9d0a8b7f429eee6a09e3c30a7f375e60"
+                  },
+                  "legalname" : {
+                    "$" : "Tulane University"
+                  },
+                  "legalshortname" : {
+                    "$" : "Tulane University"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::1697dfb3499b4ce5d875bfad9caf6e83"
+                  },
+                  "legalname" : {
+                    "$" : "University of California"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::c8204c5e88c673ce7c85ab07e1c9c70b"
+                  },
+                  "legalname" : {
+                    "$" : "University of California, Irvine"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California, Irvine"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::d11b61f63429c805d428c73d9f26fb07"
+                  },
+                  "legalname" : {
+                    "$" : "University of California, Irvine"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California, Irvine"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::3a08126e4ffc6d2e6e90f1a1a26a204c"
+                  },
+                  "legalname" : {
+                    "$" : "University of California"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::fc93de5568e14f18d8933adc2562feb9"
+                  },
+                  "legalname" : {
+                    "$" : "UNIVERSITY OF CALIFORNIA"
+                  },
+                  "legalshortname" : {
+                    "$" : "UNIVERSITY OF CALIFORNIA"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "result:organization:openaireinference",
+                  "@trust" : "1.0",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "openorgs____::bac127a191d1871e49e650573f9b352d"
+                  },
+                  "legalname" : {
+                    "$" : "University of California, Irvine"
+                  },
+                  "legalshortname" : {
+                    "$" : "UCI"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "sysimport:dedup",
+                  "@trust" : "0.900",
+                  "to" : {
+                    "@class" : "merges",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "publication",
+                    "$" : "arXiv_______::80bcb4aed2e596698927a78f8e01e40c"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::17e38943e354c7f9b1f74d6cd1958af7"
+                  },
+                  "legalname" : {
+                    "$" : "University of California"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::b79fc3e386a23c9093e5608a13228122"
+                  },
+                  "legalname" : {
+                    "$" : "University of California-Irvine"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California-Irvine"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::a203d0e8ea443e2f8ddbe58e4287467b"
+                  },
+                  "legalname" : {
+                    "$" : "University of California, Irvine"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California, Irvine"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::3b9bc9e9dc1717d21f0e74e5c488a0a8"
+                  },
+                  "legalname" : {
+                    "$" : "University of California"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "openorgs____::f6ba0dca7819f8ac3afc8aaadb3cf7ca"
+                  },
+                  "legalname" : {
+                    "$" : "University of California, Los Angeles"
+                  },
+                  "legalshortname" : {
+                    "$" : "UCLA"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "sysimport:dedup",
+                  "@trust" : "0.900",
+                  "to" : {
+                    "@class" : "merges",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "publication",
+                    "$" : "doi_________::c099bb19568b837239277a4afa3825fa"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::f40af4d4f7f52f508dff49be839eafb6"
+                  },
+                  "legalname" : {
+                    "$" : "University of California"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California"
+                  }
+                }, {
+                  "@inferenceprovenance" : "",
+                  "@inferred" : false,
+                  "@provenanceaction" : "iis",
+                  "@trust" : "0.9",
+                  "to" : {
+                    "@class" : "hasAuthorInstitution",
+                    "@scheme" : "dnet:result_project_relations",
+                    "@type" : "organization",
+                    "$" : "pending_org_::032877375c6fcfa73542448cbc2d542f"
+                  },
+                  "legalname" : {
+                    "$" : "University of California, Irvine"
+                  },
+                  "legalshortname" : {
+                    "$" : "University of California, Irvine"
+                  }
+                } ]
+              },
+              "children" : {
+                "instance" : [ {
+                  "accessright" : {
+                    "@classid" : "UNKNOWN",
+                    "@classname" : "unspecified",
+                    "@schemeid" : "dnet:access_modes",
+                    "@schemename" : "dnet:access_modes"
+                  },
+                  "collectedfrom" : {
+                    "@id" : "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+                    "@name" : "Crossref"
+                  },
+                  "hostedby" : {
+                    "@id" : "issn___print::230a353c819d0e72344507b52a8e2dfa",
+                    "@name" : "The Journal of Chemical Physics"
+                  },
+                  "dateofacceptance" : {
+                    "$" : "2022-10-21"
+                  },
+                  "instancetype" : {
+                    "@classid" : "Article",
+                    "@classname" : "Article",
+                    "@schemeid" : "dnet:publication_resource",
+                    "@schemename" : "dnet:publication_resource"
+                  },
+                  "pid" : {
+                    "@classid" : "doi",
+                    "@classname" : "Digital Object Identifier",
+                    "@schemeid" : "dnet:pid_types",
+                    "@schemename" : "dnet:pid_types",
+                    "$" : "10.1063/5.0105684"
+                  },
+                  "refereed" : {
+                    "@classid" : "peerReviewed",
+                    "@classname" : "peerReviewed",
+                    "@schemeid" : "dnet:review_levels",
+                    "@schemename" : "dnet:review_levels"
+                  },
+                  "url" : {
+                    "$" : "https://doi.org/10.1063/5.0105684"
+                  },
+                  "webresource" : {
+                    "url" : {
+                      "$" : "https://doi.org/10.1063/5.0105684"
+                    }
+                  }
+                }, {
+                  "accessright" : {
+                    "@classid" : "UNKNOWN",
+                    "@classname" : "unspecified",
+                    "@schemeid" : "dnet:access_modes",
+                    "@schemename" : "dnet:access_modes"
+                  },
+                  "collectedfrom" : {
+                    "@id" : "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+                    "@name" : "Datacite"
+                  },
+                  "hostedby" : {
+                    "@id" : "openaire____::55045bd2a65019fd8e6741a755395c8c",
+                    "@name" : "Unknown Repository"
+                  },
+                  "dateofacceptance" : {
+                    "$" : "2022-01-01"
+                  },
+                  "instancetype" : {
+                    "@classid" : "Article",
+                    "@classname" : "Article",
+                    "@schemeid" : "dnet:publication_resource",
+                    "@schemename" : "dnet:publication_resource"
+                  },
+                  "pid" : {
+                    "@classid" : "doi",
+                    "@classname" : "Digital Object Identifier",
+                    "@schemeid" : "dnet:pid_types",
+                    "@schemename" : "dnet:pid_types",
+                    "$" : "10.48550/arxiv.2206.11372"
+                  },
+                  "refereed" : {
+                    "@classid" : "nonPeerReviewed",
+                    "@classname" : "nonPeerReviewed",
+                    "@schemeid" : "dnet:review_levels",
+                    "@schemename" : "dnet:review_levels"
+                  },
+                  "url" : {
+                    "$" : "https://dx.doi.org/10.48550/arxiv.2206.11372"
+                  },
+                  "webresource" : {
+                    "url" : {
+                      "$" : "https://dx.doi.org/10.48550/arxiv.2206.11372"
+                    }
+                  }
+                }, {
+                  "accessright" : {
+                    "@classid" : "UNKNOWN",
+                    "@classname" : "unspecified",
+                    "@schemeid" : "dnet:access_modes",
+                    "@schemename" : "dnet:access_modes"
+                  },
+                  "collectedfrom" : {
+                    "@id" : "opendoar____::8b6dd7db9af49e67306feb59a8bdc52c",
+                    "@name" : "Europe PubMed Central"
+                  },
+                  "hostedby" : {
+                    "@id" : "issn___print::230a353c819d0e72344507b52a8e2dfa",
+                    "@name" : "The Journal of Chemical Physics"
+                  },
+                  "instancetype" : {
+                    "@classid" : "Article",
+                    "@classname" : "Article",
+                    "@schemeid" : "dnet:publication_resource",
+                    "@schemename" : "dnet:publication_resource"
+                  },
+                  "pid" : {
+                    "@classid" : "pmid",
+                    "@classname" : "PubMed ID",
+                    "@schemeid" : "dnet:pid_types",
+                    "@schemename" : "dnet:pid_types",
+                    "$" : 36272792
+                  },
+                  "alternateidentifier" : {
+                    "@classid" : "doi",
+                    "@classname" : "Digital Object Identifier",
+                    "@schemeid" : "dnet:pid_types",
+                    "@schemename" : "dnet:pid_types",
+                    "$" : "10.1063/5.0105684"
+                  },
+                  "refereed" : {
+                    "@classid" : "nonPeerReviewed",
+                    "@classname" : "nonPeerReviewed",
+                    "@schemeid" : "dnet:review_levels",
+                    "@schemename" : "dnet:review_levels"
+                  },
+                  "url" : {
+                    "$" : "https://pubmed.ncbi.nlm.nih.gov/36272792"
+                  },
+                  "webresource" : {
+                    "url" : {
+                      "$" : "https://pubmed.ncbi.nlm.nih.gov/36272792"
+                    }
+                  }
+                }, {
+                  "accessright" : {
+                    "@classid" : "OPEN",
+                    "@classname" : "Open Access",
+                    "@schemeid" : "dnet:access_modes",
+                    "@schemename" : "dnet:access_modes"
+                  },
+                  "collectedfrom" : {
+                    "@id" : "opendoar____::6f4922f45568161a8cdf4ad2299f6d23",
+                    "@name" : "arXiv.org e-Print Archive"
+                  },
+                  "hostedby" : {
+                    "@id" : "opendoar____::6f4922f45568161a8cdf4ad2299f6d23",
+                    "@name" : "arXiv.org e-Print Archive"
+                  },
+                  "dateofacceptance" : {
+                    "$" : "2022-06-22"
+                  },
+                  "instancetype" : {
+                    "@classid" : "Preprint",
+                    "@classname" : "Preprint",
+                    "@schemeid" : "dnet:publication_resource",
+                    "@schemename" : "dnet:publication_resource"
+                  },
+                  "pid" : {
+                    "@classid" : "arXiv",
+                    "@classname" : "arXiv",
+                    "@schemeid" : "dnet:pid_types",
+                    "@schemename" : "dnet:pid_types",
+                    "$" : "2206.11372"
+                  },
+                  "alternateidentifier" : {
+                    "@classid" : "doi",
+                    "@classname" : "Digital Object Identifier",
+                    "@schemeid" : "dnet:pid_types",
+                    "@schemename" : "dnet:pid_types",
+                    "$" : "10.1063/5.0105684"
+                  },
+                  "refereed" : {
+                    "@classid" : "nonPeerReviewed",
+                    "@classname" : "nonPeerReviewed",
+                    "@schemeid" : "dnet:review_levels",
+                    "@schemename" : "dnet:review_levels"
+                  },
+                  "url" : [ {
+                    "$" : "http://arxiv.org/abs/2206.11372"
+                  }, {
+                    "$" : "https://arxiv.org/abs/2206.11372"
+                  } ],
+                  "webresource" : [ {
+                    "url" : {
+                      "$" : "http://arxiv.org/abs/2206.11372"
+                    }
+                  }, {
+                    "url" : {
+                      "$" : "https://arxiv.org/abs/2206.11372"
+                    }
+                  } ]
+                } ]
+              }
+            }
+          }
+        }
+      } ]
+    },
+    "browseResults" : null
+  }
+}

@@ -1,0 +1,93 @@
+✔ [1979/1999] Built HFKinetic.Fermion
+✔ [1980/1999] Built HFKinetic.Global
+✔ [1981/1999] Built HFKinetic.Witness
+✔ [1982/1999] Built HFKinetic.Transfer
+✔ [1983/1999] Built HFKinetic.HookeForms
+✔ [1984/1999] Built HFKinetic.BoundStep
+✔ [1985/1999] Built HFKinetic.CertmidUA
+✔ [1986/1999] Built HFKinetic.CertmidUC
+✔ [1987/1999] Built HFKinetic.CertmidUB
+✔ [1988/1999] Built HFKinetic.CertweakU
+✔ [1989/1999] Built HFKinetic.CertmidLB
+✔ [1990/1999] Built HFKinetic.CertmidLA
+✔ [1991/1999] Built HFKinetic.CertgapH
+✔ [1992/1999] Built HFKinetic.CertgapB
+✔ [1993/1999] Built HFKinetic.CertweakL
+✔ [1994/1999] Built HFKinetic.CertgapA
+✔ [1995/1999] Built HFKinetic.CertnormB
+✔ [1996/1999] Built HFKinetic.CertnormA
+✔ [1997/1999] Built HFKinetic.Hooke
+ℹ [1998/1999] Built HFKinetic
+info: .\.\.\.\HFKinetic.lean:5:0: 'HFKinetic.Hooke.mulStepLo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:6:0: 'HFKinetic.Hooke.mulStepHi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:7:0: 'HFKinetic.Hooke.CertgapA.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:8:0: 'HFKinetic.Hooke.CertgapA.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:9:0: 'HFKinetic.Hooke.CertgapB.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:10:0: 'HFKinetic.Hooke.CertgapB.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:11:0: 'HFKinetic.Hooke.CertgapH.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:12:0: 'HFKinetic.Hooke.CertgapH.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:13:0: 'HFKinetic.Hooke.CertmidLA.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:14:0: 'HFKinetic.Hooke.CertmidLA.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:15:0: 'HFKinetic.Hooke.CertmidLB.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:16:0: 'HFKinetic.Hooke.CertmidLB.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:17:0: 'HFKinetic.Hooke.CertmidUA.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:18:0: 'HFKinetic.Hooke.CertmidUA.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:19:0: 'HFKinetic.Hooke.CertmidUB.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:20:0: 'HFKinetic.Hooke.CertmidUB.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:21:0: 'HFKinetic.Hooke.CertmidUC.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:22:0: 'HFKinetic.Hooke.CertmidUC.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:23:0: 'HFKinetic.Hooke.CertnormA.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:24:0: 'HFKinetic.Hooke.CertnormA.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:25:0: 'HFKinetic.Hooke.CertnormB.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:26:0: 'HFKinetic.Hooke.CertnormB.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:27:0: 'HFKinetic.Hooke.CertweakL.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:28:0: 'HFKinetic.Hooke.CertweakL.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:29:0: 'HFKinetic.Hooke.CertweakU.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:30:0: 'HFKinetic.Hooke.CertweakU.checkPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:31:0: 'HFKinetic.slater_plucker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:32:0: 'HFKinetic.shell_slater' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:33:0: 'HFKinetic.singlet_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:34:0: 'HFKinetic.shell_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:35:0: 'HFKinetic.plucker_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:36:0: 'HFKinetic.ground_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:37:0: 'HFKinetic.exact_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:38:0: 'HFKinetic.exact_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:39:0: 'HFKinetic.undo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:40:0: 'HFKinetic.rotate_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:41:0: 'HFKinetic.hf_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:42:0: 'HFKinetic.hf_coercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:43:0: 'HFKinetic.singles_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:44:0: 'HFKinetic.shell_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:45:0: 'HFKinetic.shell_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:46:0: 'HFKinetic.Hooke.hden_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:47:0: 'HFKinetic.Hooke.valid_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:48:0: 'HFKinetic.Hooke.valid_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:49:0: 'HFKinetic.Hooke.valid_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:50:0: 'HFKinetic.Hooke.secant_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:51:0: 'HFKinetic.Hooke.weak_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:52:0: 'HFKinetic.Hooke.moment_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:53:0: 'HFKinetic.Hooke.moment_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:54:0: 'HFKinetic.Hooke.envelope_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:55:0: 'HFKinetic.Hooke.from_analytic_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:56:0: 'HFKinetic.Hooke.pi_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:57:0: 'HFKinetic.Hooke.gap_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:58:0: 'HFKinetic.Hooke.virial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:59:0: 'HFKinetic.Hooke.exact_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:60:0: 'HFKinetic.Hooke.hf_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:61:0: 'HFKinetic.Hooke.radial_uncertainty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:62:0: 'HFKinetic.Hooke.moment_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:63:0: 'HFKinetic.Hooke.strong_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:64:0: 'HFKinetic.spinMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:65:0: 'HFKinetic.occupation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:66:0: 'HFKinetic.relative_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:67:0: 'HFKinetic.cluster_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:68:0: 'HFKinetic.envelope_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:69:0: 'HFKinetic.high_projection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:70:0: 'HFKinetic.global_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:71:0: 'HFKinetic.kinetic_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:72:0: 'HFKinetic.trial_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:73:0: 'HFKinetic.rational_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:74:0: 'HFKinetic.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:75:0: 'HFKinetic.two_centre_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\HFKinetic.lean:76:0: 'HFKinetic.concentration_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

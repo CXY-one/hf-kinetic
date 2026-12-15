@@ -1,0 +1,11 @@
+* text=auto eol=lf
+# Preserve the exact audited inputs, recorded output and upstream bytes.
+lean/** -text whitespace=cr-at-eol
+three/** -text whitespace=cr-at-eol
+vendor/fei/** -text linguist-vendored -whitespace
+results/*.txt -text linguist-generated whitespace=cr-at-eol
+results/*.json linguist-generated
+sources/*.json linguist-generated
+AUDIT_REPORT_GPT-6.md -text -whitespace
+results/external-fei-check.json -text whitespace=cr-at-eol
+external/CLB.lean -text whitespace=cr-at-eol

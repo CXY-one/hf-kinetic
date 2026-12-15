@@ -1,0 +1,191 @@
+[
+  {
+    "q": "\"2206.11372\"",
+    "url": "https://api.github.com/search/repositories?q=%222206.11372%22+in%3Aname%2Cdescription%2Creadme&per_page=75",
+    "status": 200,
+    "n": 0,
+    "incomplete_results": false,
+    "message": "",
+    "items": []
+  },
+  {
+    "q": "\"10.1063/5.0105684\"",
+    "url": "https://api.github.com/search/repositories?q=%2210.1063%2F5.0105684%22+in%3Aname%2Cdescription%2Creadme&per_page=75",
+    "status": 200,
+    "n": 0,
+    "incomplete_results": false,
+    "message": "",
+    "items": []
+  },
+  {
+    "q": "\"Hartree-Fock kinetic energy\"",
+    "url": "https://api.github.com/search/repositories?q=%22Hartree-Fock+kinetic+energy%22+in%3Aname%2Cdescription%2Creadme&per_page=75",
+    "status": 200,
+    "n": 4,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/felixfei-research/hartree-fock-kinetic-energy",
+        "A Coulomb counterexample to the kinetic-energy conjecture"
+      ],
+      [
+        "https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample",
+        "Research manuscript and supporting checks for a symmetry-preserving two-electron Hartree–Fock kinetic-energy counterexample in local confining potentials."
+      ],
+      [
+        "https://github.com/HandsomeSteven666/HandsomeSteven666",
+        null
+      ],
+      [
+        "https://github.com/hyperammonemia/hartree-fock-kinetic-witness",
+        "Proposed continuum counterexample to the Hartree-Fock kinetic-energy conjecture of Crisostomo, Levy and Burke. Analytic derivation, audit and partial Lean verification."
+      ]
+    ]
+  },
+  {
+    "q": "\"kinetic correlation energy\" \"Hubbard\"",
+    "url": "https://api.github.com/search/repositories?q=%22kinetic+correlation+energy%22+%22Hubbard%22+in%3Aname%2Cdescription%2Creadme&per_page=75",
+    "status": 200,
+    "n": 0,
+    "incomplete_results": false,
+    "message": "",
+    "items": []
+  },
+  {
+    "q": "\"Crisostomo\" \"Levy\" \"Burke\"",
+    "url": "https://api.github.com/search/repositories?q=%22Crisostomo%22+%22Levy%22+%22Burke%22+in%3Aname%2Cdescription%2Creadme&per_page=75",
+    "status": 200,
+    "n": 4,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/felixfei-research/hartree-fock-kinetic-energy",
+        "A Coulomb counterexample to the kinetic-energy conjecture"
+      ],
+      [
+        "https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample",
+        "Research manuscript and supporting checks for a symmetry-preserving two-electron Hartree–Fock kinetic-energy counterexample in local confining potentials."
+      ],
+      [
+        "https://github.com/hyperammonemia/hartree-fock-kinetic-witness",
+        "Proposed continuum counterexample to the Hartree-Fock kinetic-energy conjecture of Crisostomo, Levy and Burke. Analytic derivation, audit and partial Lean verification."
+      ],
+      [
+        "https://github.com/Sethguy0987654321/college-football",
+        null
+      ]
+    ]
+  },
+  {
+    "q": "\"Hooke\" \"Hartree-Fock\" \"kinetic\"",
+    "url": "https://api.github.com/search/repositories?q=%22Hooke%22+%22Hartree-Fock%22+%22kinetic%22+in%3Aname%2Cdescription%2Creadme&per_page=75",
+    "status": 200,
+    "n": 5,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/BenedictIrwin/ExactDFT",
+        "Exact Learning Results for Density Functional Theory"
+      ],
+      [
+        "https://github.com/VideoGameOutlaw/orbitalis",
+        "An electronic-structure engine in dependency-free C++20: Hartree-Fock to CCSD(T) and FCI, DFT, gradients and frequencies, checked against exact results, with an engraved chemist's notebook."
+      ],
+      [
+        "https://github.com/johnchan713/maths_physics_showcase",
+        "maths and physics programming functions and utilities across a wide domain of functions in C++"
+      ],
+      [
+        "https://github.com/HackerX7889/Fortran-Code-Repos",
+        null
+      ],
+      [
+        "https://github.com/Vivacada/Vivacada-Open-Curriculum",
+        "Self-Study Curriculum for First-Year to Master's-Level Material Across Many Academic Subjects"
+      ]
+    ]
+  },
+  {
+    "q": "\"Hubbard dimer\" \"Pribram-Jones\"",
+    "url": "https://api.github.com/search/repositories?q=%22Hubbard+dimer%22+%22Pribram-Jones%22+in%3Aname%2Cdescription%2Creadme&per_page=75",
+    "status": 200,
+    "n": 0,
+    "incomplete_results": false,
+    "message": "",
+    "items": []
+  },
+  {
+    "q": "\"Hartree-Fock\" \"conjecture\" \"kinetic\"",
+    "url": "https://api.github.com/search/repositories?q=%22Hartree-Fock%22+%22conjecture%22+%22kinetic%22+in%3Aname%2Cdescription%2Creadme&per_page=75",
+    "status": 200,
+    "n": 14,
+    "incomplete_results": false,
+    "message": "",
+    "items": [
+      [
+        "https://github.com/felixfei-research/hartree-fock-kinetic-energy",
+        "A Coulomb counterexample to the kinetic-energy conjecture"
+      ],
+      [
+        "https://github.com/hyperammonemia/hartree-fock-kinetic-witness",
+        "Proposed continuum counterexample to the Hartree-Fock kinetic-energy conjecture of Crisostomo, Levy and Burke. Analytic derivation, audit and partial Lean verification."
+      ],
+      [
+        "https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample",
+        "Research manuscript and supporting checks for a symmetry-preserving two-electron Hartree–Fock kinetic-energy counterexample in local confining potentials."
+      ],
+      [
+        "https://github.com/HandsomeSteven666/HandsomeSteven666",
+        null
+      ],
+      [
+        "https://github.com/johnchan713/maths_physics_showcase",
+        "maths and physics programming functions and utilities across a wide domain of functions in C++"
+      ],
+      [
+        "https://github.com/hdj020402/chemrxiv-weekly",
+        null
+      ],
+      [
+        "https://github.com/ahmedkerouat/black-hole-papers",
+        "automated list of black hole papers using arxiv api."
+      ],
+      [
+        "https://github.com/jackyko1991/tensorizer",
+        "Study physics equations in tensor form: vector form → index notation → PyTorch einsum code → animated solution"
+      ],
+      [
+        "https://github.com/wanghaisheng/wearable-device-arxiv-paper-daily",
+        "track latest research on wearable device area"
+      ],
+      [
+        "https://github.com/YuzeHao2023/daily-arxiv-ai4physics",
+        "🎓Automatically Update AI4Physics Papers Daily using Github Actions"
+      ],
+      [
+        "https://github.com/davidmdrpi/geometrodynamics",
+        "Geometrodynamics bulk antipodal mechanics. Simulates theoretical physics model where General Relativity reproduces Quantum Electrodynamics by modeling stable particles as non-orientable wormholes (matter/antimatter) and photons as gravitational waves focusing at global antipodal locations."
+      ],
+      [
+        "https://github.com/xiyin137/PhysicsLogic",
+        null
+      ],
+      [
+        "https://github.com/CYandYue/Auto-Get-Papers-pro",
+        null
+      ]
+    ]
+  },
+  {
+    "q": "\"HF kinetic energy\"",
+    "url": "https://api.github.com/search/repositories?q=%22HF+kinetic+energy%22+in%3Aname%2Cdescription%2Creadme&per_page=75",
+    "status": 200,
+    "n": 0,
+    "incomplete_results": false,
+    "message": "",
+    "items": []
+  }
+]
